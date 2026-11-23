@@ -7,7 +7,7 @@ format: revealjs
 
 ### Outline 
 1. Motivation
-2. Philosophical Preliminaries
+2. Philosophical [Preliminaries]{.underline}
 3. The Categorical Paradigm
 4. What is Category Theory
 5. Basic Concepts of Category Theory
@@ -22,7 +22,14 @@ format: revealjs
 :::
 
 # Motivation
+
+- Hesitance
+- Social Ontology
+- Search as Learning
+
+::: {.notes}
 The motivation behind this work is to explore the interplay between hesitance, social ontology, and conceptual frameworks, and how these elements influence our understanding of power and social dynamics.
+:::
 
 
 # Philosophical Preliminaries
