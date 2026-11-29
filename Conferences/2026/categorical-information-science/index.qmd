@@ -1,15 +1,22 @@
 ---
-title: Hesitance, Social Ontology, and Concepts
+title: An Algebra of Social Ontology
+subtitle: Categorical Information Science as a Compositional Modeling Framework
 author: "Ngozi Harrison"
-date: 2026-06-05
+institute: "Field Notes : Stack Exchange"
+date: 12/03/2026
 format: revealjs
+theme: default
+title-slide-attributes:
+  data-background-color: "#03057C"
+  data-background-image: "images/bgimage.jpg"
+  data-background-size: "cover"
+  data-background-opacity: "0.2"
 ---
 
-### Outline 
+### Overview 
 1. Motivation
-2. Philosophical [Preliminaries]{.underline}
-3. The Categorical Paradigm
-4. What is Category Theory
+2. Philosophical Preliminaries
+4. What is Category Theory?
 5. Basic Concepts of Category Theory
 6. Applied Category Theory
 7. Knowledge Representation using Ologs
@@ -18,10 +25,27 @@ format: revealjs
 
 # {.center}
 ::: {style="text-align: center;"}
-> To us power is, first of all, the ability to define phenomena, and secondly the ability to make these phenomena act in a desired manner. – Huey P. Newton
+*To us power is, first of all, the ability to define phenomena, and secondly the ability to make these phenomena act in a desired manner.* 
+
+– Huey P. Newton
 :::
 
-# Motivation
+## {.center}
+::: {.columns}
+
+::: {.column}
+![](images/images(14).jpg)
+:::
+::: {.column}
+![](images/IMG_0440.JPG)
+:::
+:::
+
+# Motivating Questions
+- How do we discover, structure, and learn concepts within dynamic social worlds?
+- How can we build mathematically formal, auditable models of social ontologies without imposing coercive top-down standardization?
+
+
 
 - Hesitance
 - Social Ontology
@@ -31,6 +55,20 @@ format: revealjs
 The motivation behind this work is to explore the interplay between hesitance, social ontology, and conceptual frameworks, and how these elements influence our understanding of power and social dynamics.
 :::
 
+
+# Research Trajectories
+::: {.columns}
+
+::: {.column}
+Machine Learning, Quantification, and Hesitance
+  My dissertation work is focused on critically examining the epistemological foundations, assumptions, and practices of machine learning and quantification through three case studies.
+
+:::
+
+::: {.column}
+Search as Learning and Personal Knowledge Management
+::: 
+:::
 
 # Philosophical Preliminaries
 
@@ -45,29 +83,51 @@ Deleuze and Guattari: Conceptual Personae and the Rhizome
 
 ## Conceptual Desedimentation 
  
+::: {style="text-align: center;"}
+"We must desediment"  (Chandler 1)
+
+:::
+
 :::: {.columns}
 
 ::: {.column}
-contents...
+Conceptual desedimentation challenges the apparent stability of bedrock concepts within philosophy and social theory. 
+
+::: 
+
+::: {.column} 
+Nahum Chandler's concept of a paraontology is an example of an important intervention and explication of how Black Thought and Black study desediments philosophical concepts and methods. 
+
+:::
 :::
 
-::: {.column}
-```{mermaid}
-flowchart LR
-  X([Derrida]) --> Y([Chandler])
-  W([Du Bois]) --> Y([Chandler])
-  Y([Chandler]) --> Z([Moten])
-```
-:::
+# Social Ontology
 
-::::
+Focused on the nature and existence of the social world and phenomena that can be said to make up the social world.
 
 
+# What is Category Theory {background-color="#03057C" }
 
-# What is Category Theory
 
+# The Categorical Paradigm
 Category theory is a branch of mathematics that deals with abstract structures and relationships between them. It provides a unifying framework for understanding different mathematical concepts and their interconnections. In the context of social ontology and conceptual frameworks, category theory can help formalize and analyze the relationships between various social entities and concepts.
 
+## {.center} 
+The language of categories is affectionately known as
+“abstract nonsense,” so named by Norman Steenrod. This
+term is essentially accurate and not necessarily derogatory:
+categories refer to “nonsense” in the sense that they are all
+about the “structure,” and not about the “meaning,” of what
+they represent.
+
+-- Paulo Aluffi, Algebra: Chapter 0
+
+## {.center}
+Mathematical objects are determined by–and understood
+by–the network of relationships they enjoy with all the other
+objects of their species.
+
+-- Barry Mazur
 
 ## Basic Concepts of Category Theory
 
@@ -83,6 +143,37 @@ Category theory is a branch of mathematics that deals with abstract structures a
 
 - For any two morphisms $f: X \to Y$ and $g: Y \to Z$ in a category $C$, there exists a composition morphism $g \circ f: X \to Z$ satisfying associativity and identity properties.
 
+
+## Common Mathematical Domains and the Categorical Viewpoint
+
+| Domain | Category | Objects | Morphisms
+---------|----------|---------|----------
+Set theory | $\text{Set}$ | sets | functions
+Group theory | $\text{Grp}$ | groups | group homomorphisms
+Linear Algebra | $\text{Vect}_{\mathbb R}$ | Real valued vector spaces | linear maps
+Topology | $\text{Top}$ | Topological Spaces | Continuous Maps
+
+
+
+## A quick note on cardinality and paradoxes
+There is a difference between two kinds of categories in terms of their *size*. A category $\mathcal C$ is considered small if $ob(\mathcal C)$ and $mor(\mathcal C)$ are sets. Otherwise $\mathcal C$ is a large category. This helps us to avoid russell's paradox as we will see in the next example. 
+
+
+## Morphisms
+Def: An Isomorphism in a category is a morphism $f: X \to Y$ for which there exists a morphism $g:Y \to X$ so that $gf=1_x$ and $fg=1_y$. If there exists an isomorphism between objects $X$ and $Y$ then we say they are isomorphic and write $X \eqsim Y$
+
+Def: 
+
+## the Category Set
+
+## Functor
+A functor $F: A \to B$ maps  objects and morphisms while preserving identities and composition: 
+$$
+F(id_x) = id_{F(x)} \\
+F(g \circ f) = F(g) \circ F(f)
+$$
+
+
 # test 
 - **Object** An entity within a category.
 - **Morphism** A directed relationship (arrow) between two objects in a category.
@@ -92,3 +183,46 @@ Category theory is a branch of mathematics that deals with abstract structures a
 
 # contd
 - **Identity Morphism** A morphism that acts as a neutral element for composition, associated with each object in a category.
+
+# Applied Category Theory {background-color="#03057C" }
+
+# What is Applied Category Theory
+::: {.columns}
+
+
+::: {.column}
+Applied Category Theory seeks to leverage the structure and paradigm of category theory in other areas of scientific research
+:::
+::: {.column}
+Three themes
+
+- Category Theory as a Model of Models
+- Compositionality
+- Functorial Semantics
+:::
+
+
+:::
+
+# Category Theory as a model of models
+
+
+# Compositionality
+"mathematicians do not study objects but relations between objects" -- Poincare
+Compositionality focuses on how complex behavior and structures can be assembled out of simpler parts. 
+
+# Functorial Semantics
+- The notion of a model needs a language to construct that model and semantics to assign meaning to the construction. In language we consider this divide between structure and meaning in terms of syntax and semantics. 
+- A functor is a structure preserving map between two categories. For a functor $F: C\to D$ we can view this as in intepretation of category $C$ within category $D$. 
+- A model can be considered a functor from a syntax category to a semantics category. 
+- The concept of functorial semantics was first described by William Lawvere in his PhD thesis
+
+
+# Applied Category Theory as an Information Paradigm
+Category theory shifts our perspective to describing and prescribing information objects to definings things by their structures and networks of relationships. 
+Compositionality as assembling of local knowledges: Complex systems are assembled of smaller local subsystems and knowledge can be composed and translated across contexts. 
+
+# Categorical Information Science (CIS) as a computational modeling tool for critical social inquiry
+
+# Knowledge Representation using Ologs
+
