@@ -1,0 +1,22 @@
+% diagram of a product of two objects in a category
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz-cd}
+
+\begin{document}
+
+
+\begin{tikzcd}
+   & Q & \\
+   X 
+    \arrow[ur, "f"']
+    \arrow[r, "i_1"']
+   & X \coprod Y
+    \arrow[u, "\exists! u"']
+   & Y 
+    \arrow[ul, "g"]
+   \arrow[l, "i_2"]
+\end{tikzcd}
+
+
+\end{document}

@@ -35,8 +35,27 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
-  <link rel="stylesheet" href="index_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="index_files/libs/revealjs/dist/theme/quarto-7bb6be08570019d9c4232723f35c3bda.css">
   <link href="index_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="index_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="index_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -128,6 +147,9 @@
       margin-right: 0; 
     }
   </style>
+  <script src="index_files/libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="index_files/libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="index_files/libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -150,9 +172,8 @@ Ngozi Harrison
 
   <p class="date">2026-12-03</p>
 </section>
-<section class="slide level2">
-
-<h3 id="overview">Overview</h3>
+<section id="overview" class="slide level2">
+<h2>Overview</h2>
 <ol type="1">
 <li>Motivation</li>
 <li>Philosophical Preliminaries</li>
@@ -160,14 +181,17 @@ Ngozi Harrison
 <li>Basic Concepts of Category Theory</li>
 <li>Applied Category Theory</li>
 <li>Knowledge Representation using Ologs</li>
+<li>Computational Tool Ecosystem</li>
+<li>Conclusion and Future Directions</li>
 </ol>
 </section>
-<section>
-<section id="section" class="title-slide slide level1 center">
-<h1></h1>
-<div style="text-align: center;">
-<p><em>To us power is, first of all, the ability to define phenomena, and secondly the ability to make these phenomena act in a desired manner.</em></p>
-<p>– Huey P. Newton</p>
+<section id="section" class="slide level2 center">
+<h2></h2>
+<div class="quote">
+<p>To us power is, first of all, the ability to define phenomena, and secondly the ability to make these phenomena act in a desired manner.</p>
+<div class="attribution">
+<p>– Huey P. Newton,</p>
+</div>
 </div>
 </section>
 <section id="section-1" class="slide level2 center">
@@ -178,16 +202,6 @@ Ngozi Harrison
 </div><div class="column">
 <p><img data-src="images/IMG_0440.JPG"></p>
 </div></div>
-</section></section>
-<section id="motivating-questions" class="title-slide slide level1 center">
-<h1>Motivating Questions</h1>
-<ul>
-<li><p>How do we discover, structure, and learn concepts within dynamic social worlds?</p></li>
-<li><p>How can we build mathematically formal, auditable models of social ontologies without imposing coercive top-down standardization?</p></li>
-<li><p>Hesitance</p></li>
-<li><p>Social Ontology</p></li>
-<li><p>Search as Learning</p></li>
-</ul>
 <aside class="notes">
 <p>The motivation behind this work is to explore the interplay between hesitance, social ontology, and conceptual frameworks, and how these elements influence our understanding of power and social dynamics.</p>
 <style type="text/css">
@@ -202,37 +216,107 @@ Ngozi Harrison
           display:block!important;
       }</style></aside>
 </section>
-
-<section id="research-trajectories" class="title-slide slide level1 center">
-<h1>Research Trajectories</h1>
+<section id="motivation" class="slide level2 section-cover">
+<h2>Motivation</h2>
+</section>
+<section id="my-current-research-agenda" class="slide level2 smaller">
+<h2>My Current Research Agenda</h2>
 <div class="columns">
 <div class="column">
-<p>Machine Learning, Quantification, and Hesitance My dissertation work is focused on critically examining the epistemological foundations, assumptions, and practices of machine learning and quantification through three case studies.</p>
+<p><strong>Machine Learning, Quantification, and Racialism</strong></p>
+<p>My dissertation work is focused on critically examining the epistemological foundations, assumptions, and practices of machine learning and quantification through three case studies. These case studies explore how racial thinking and paradigmatic practices obscure how tools of measurement and quantification overdetermine social reality.</p>
 </div><div class="column">
-<p>Search as Learning and Personal Knowledge Management</p>
+<p><strong>Search as Learning, Personal Knowledge Management, and Information Seeking as Socio-Cognitive (Cybernetic???) Process</strong></p>
+<p>My secondary research trajectory lies in examining how individuals and communities engage with information and knowledge within learning contexts, emphasizing the role of search as a cognitive and social process. The goal is to build theoretical models and systems that support shifts within knowedge structures and conceptual understanding.</p>
 </div></div>
 </section>
-
-<section>
-<section id="philosophical-preliminaries" class="title-slide slide level1 center">
-<h1>Philosophical Preliminaries</h1>
-
-</section>
-<section id="concepts-three-philosophical-perspectives" class="slide level2 smaller">
-<h2>Concepts – Three Philosophical Perspectives</h2>
+<section id="machine-learning-hesitant-asymptotic-thinking-data-and-the-politics-of-measurement" class="slide level2 smaller">
+<h2>Machine Learning Hesitant: Asymptotic Thinking, Data, and the Politics of Measurement</h2>
 <ul>
-<li><strong>Kant</strong> Kantian philosophy emphasizes the role of concepts in structuring our experience of the world. Our ability to grasp experience is mediated by a priori concepts called the categories that structure the conditions of possibility for experience itself and reason.</li>
-<li><strong>Hegel</strong> Hegelian philosophy views concepts as dynamic and evolving within the context of historical and social development. The Concept (Begriff) is central to understanding the development of thought and reality in Hegel’s system.</li>
-<li><strong>Brandom</strong> In <em>A Spirit of Trust</em>, Brandom focuses on the inferential role of concepts in our discursive practices, highlighting the social dimension of conceptual understanding and the role of norms in guiding our use of concepts.</li>
+<li>RQ1: What hidden assumptions inform normative practices in the application of machine learning and statistical techniques when investigating social phenomena?</li>
+<li>RQ2: How do hidden assumptions and normative practices impact the application of machine learning and statistical methods in investigating social phenomena?</li>
+<li>Case Study 1 - Critical analysis of the i.i.d. assumption within statistics and machine learning libraries and social implications of i.i.d. thinking</li>
+<li>Case Study 2 - Reverse Engineering of Hidden Markov Models and comparative epistemology of information across psychometrics, cybernetics, and statistics</li>
+<li>Case study 3 - Computationa Critical Technocultural Discourse Analysis of government documents and public comments regarding Statistical Policy no.15 regarding collection of race data</li>
 </ul>
-</section></section>
-<section>
-<section id="pedagogy-of-the-concept" class="title-slide slide level1 center">
-<h1>Pedagogy of the Concept</h1>
+</section>
+<section id="search-as-learning" class="slide level2">
+<h2>Search as Learning</h2>
+<p>Growing interdisciplinary field and body of research emerging from HCI and information science focused on building search interfaces that encourage and facilitate learning</p>
+</section>
+<section id="personal-knowledge-management" class="slide level2">
+<h2>Personal Knowledge Management</h2>
+<p>Personal Knowledge management (PKM) refers to a body of practices, tools and communities for building personal archives and networks systems of knowledge.</p>
+<p>Methods</p>
+<ul>
+<li>Zettlekasten</li>
+</ul>
+<p>Tools</p>
+<ul>
+<li>Obsidian</li>
+<li>Logseq</li>
+<li>Notion</li>
+</ul>
+</section>
+<section id="bringing-it-all-together" class="slide level2 center">
+<h2>Bringing it all Together</h2>
+
+<img data-src="images/board.jpg" class="r-stretch"></section>
+<section id="converging-themes" class="slide level2">
+<h2>Converging Themes</h2>
+<ul>
+<li>Hesitance, Asymptotic Thinking, and the limits of formalization</li>
+<li>Social ontology and the structure of social reality</li>
+<li>Concepts and their role in structuring knowledge and social reality</li>
+</ul>
+</section>
+<section id="motivating-question-for-todays-presentation" class="slide level2">
+<h2>Motivating Question for Todays Presentation</h2>
+<ul>
+<li>What is the role of concepts in structuring social reality?</li>
+<li>What are the benefits and limits of formally modelling social concepts and ontologies?</li>
+<li>How can we leverage category theory and critical theories of concepts to better understand and model social ontologies?</li>
+<li>How do we discover, structure, and learn concepts within dynamic social worlds?</li>
+<li>How can we build mathematically formal, auditable models of social ontologies without imposing coercive top-down standardization?</li>
+</ul>
+</section>
+<section id="philosophical-preliminaries" class="slide level2 section-cover">
+<h2>Philosophical Preliminaries</h2>
+</section>
+<section id="concepts---a-core-philosophical-notion" class="slide level2 smaller">
+<h2>Concepts - A Core Philosophical Notion</h2>
+<p>Concepts are a often considered to be the fundamental unit of thought. Philosophy is deeply concerned with the nature, formation, an role of concepts in structuring knowledge, thought and experience.</p>
+<p>What is particular to philosophy is that the object of analysis and the tool for analysis is in many cases one and the same. Concepts are the tools that we use to structure and reason about the world, which appears to us as conceptually mediated.</p>
+<p>This dual role of concepts as both the subject and instrument of philosophical inquiry underscores their centrality in understanding the structure of knowledge and social reality.</p>
+</section>
+<section id="historical-perspectives-on-concepts" class="slide level2">
+<h2>Historical Perspectives on Concepts</h2>
+<p>Many philosophers have keenly focused on concepts and their role within thinking and reasoning. Here we focus on Kant, Frege, Hegel, and Brandom to provide four different systematic approaches to the nature and function of concepts.</p>
+</section>
+<section id="kant-1724-1804---the-role-of-concepts-in-structuring-experience" class="slide level2">
+<h2>Kant (1724-1804) - The Role of Concepts in Structuring Experience</h2>
+<p>Kantian philosophy emphasizes the role of concepts in structuring our experience of the world. Our ability to grasp experience is mediated by a priori concepts called the categories that structure the conditions of possibility for experience itself and reason.</p>
+</section>
+<section id="hegel-1770-1831---the-concept-begriff-and-dialecticaldevelopment" class="slide level2">
+<h2>Hegel (1770-1831) - The Concept (Begriff) and DialecticalDevelopment</h2>
+<ul>
+<li><strong>Hegel</strong> Hegelian philosophy views concepts as dynamic and evolving within the context of historical and social development. The Concept (Begriff) is central to understanding the development of thought and reality in Hegel’s system.</li>
+</ul>
+</section>
+<section id="frege-1848-1925---concepts-and-logic" class="slide level2">
+<h2>Frege (1848-1925) - Concepts and Logic</h2>
+<p>Frege’s work in logic and the philosophy of language emphasizes the distinction between concepts and objects. Concepts, for Frege, are functions that map objects to truth values, and understanding their logical structure is crucial for rigorous reasoning and the foundation of mathematics.</p>
+</section>
+<section id="brandom-b.-1950---inferentialism-and-the-social-dimension-of-concepts" class="slide level2">
+<h2>Brandom (b. 1950) - Inferentialism and the Social Dimension of Concepts</h2>
+<p>In <em>A Spirit of Trust</em>, Brandom <span class="citation" data-cites="brandomSpiritTrustReading2019">(<a href="#/references" role="doc-biblioref" onclick="">2019</a>)</span> focuses on the inferential role of concepts in our discursive practices, highlighting the social dimension of conceptual understanding and the role of norms in guiding our use of concepts . Brandom situates his project as influenced by all of the following thinkers in addition to his training within American Pragmatism under Richard Rorty.</p>
+</section>
+<section id="pedagogy-of-the-concept" class="slide level2">
+<h2>Pedagogy of the Concept</h2>
 <p>Deleuze and Guattari: Conceptual Personae and the Rhizome</p>
 </section>
-<section id="conceptual-desedimentation" class="slide level2">
-<h2>Conceptual Desedimentation</h2>
+<section id="conceptual-desedimentation-and-the-conceptual-work-of-blackafricana-philosophy" class="slide level2">
+<h2>Conceptual Desedimentation and the Conceptual Work of Black/Africana Philosophy</h2>
 <div style="text-align: center;">
 <p>“We must desediment” (Chandler 1)</p>
 </div>
@@ -242,31 +326,163 @@ Ngozi Harrison
 </div><div class="column">
 <p>Nahum Chandler’s concept of a paraontology is an example of an important intervention and explication of how Black Thought and Black study desediments philosophical concepts and methods.</p>
 </div></div>
-</section></section>
-<section id="social-ontology" class="title-slide slide level1 center">
-<h1>Social Ontology</h1>
-<p>Focused on the nature and existence of the social world and phenomena that can be said to make up the social world.</p>
 </section>
-
-<section id="what-is-category-theory" class="title-slide slide level1 center" data-background-color="#03057C">
-<h1>What is Category Theory</h1>
-
+<section id="social-ontology" class="slide level2">
+<h2>Social Ontology</h2>
+<div class="columns">
+<div class="column">
+<ul>
+<li>“Social ontology is the philosophical field concerned with the nature and existence of social things and phenomena.” <span class="citation" data-cites="collinsIntroductionOxfordHandbook2026">(<a href="#/references" role="doc-biblioref" onclick="">Collins et al. 2026</a>)</span></li>
+<li>Focused on the nature and existence of the social world and phenomena that can be said to make up the social world.</li>
+<li>Not necessarily concerned with the behavior of social phenoneman but rather what social entities are such that they exist and exhibit such behavior.</li>
+<li>Social ontology thus investigates the fundamental categories and structures that constitute the social world.</li>
+</ul>
+</div><div class="column">
+<p><img data-src="images/handbook-social-ontology.jpg" style="width:50.0%"></p>
+</div></div>
 </section>
-
-<section>
-<section id="the-categorical-paradigm" class="title-slide slide level1 center">
-<h1>The Categorical Paradigm</h1>
-<p>Category theory is a branch of mathematics that deals with abstract structures and relationships between them. It provides a unifying framework for understanding different mathematical concepts and their interconnections. In the context of social ontology and conceptual frameworks, category theory can help formalize and analyze the relationships between various social entities and concepts.</p>
+<section id="key-questions-in-social-ontology" class="slide level2 smaller">
+<h2>Key Questions in Social Ontology</h2>
+<p>Collins et al <span class="citation" data-cites="collinsIntroductionOxfordHandbook2026">(<a href="#/references" role="doc-biblioref" onclick="">Collins et al. 2026</a>)</span> distinguish between two types of questions in social ontology.</p>
+<div class="columns">
+<div class="column">
+<h4 id="constituitive-questions">Constituitive Questions</h4>
+<ul>
+<li>What is a social thing?</li>
+<li>What are the fundamental categories and structures that constitute the social world?</li>
+<li>What are the essential characteristics or properties that make something into a particular social kind, entity, or phenomena?</li>
+</ul>
+</div><div class="column">
+<h4 id="generative-questions">Generative Questions</h4>
+<ul>
+<li>What puts the social world and social entities in place?</li>
+<li>Given a specific property that we would ascribe to a social phenomena, what makes this a defining attribute of the kind of social entity or phenomenon that it is?</li>
+<li>How do social entities and phenomena come into being and maintain their existence within the social world?</li>
+<li>What are the mechanisms or processes through which social structures and institutions are generated and sustained?</li>
+<li>What generates and sustains the ontological status of social categories, entities, and phenomena?</li>
+</ul>
+</div></div>
+</section>
+<section id="historical-background-of-social-ontology" class="slide level2">
+<h2>Historical Background of Social Ontology</h2>
+<ul>
+<li>The term and philosophical field is relatively new, but the core questions and investigations are ancient and inherently interdisciplinary, drawing from philosophy, sociology, anthropology, and other social sciences.</li>
+<li>Early social ontology can be traced back to classical philosophy, where thinkers like Aristotle and Plato explored the nature of social entities and their roles within society.</li>
+<li>In the modern era, social ontology has been influenced by the works of Hegel, Durkheim, and Searle, among others, who have contributed to our understanding of social structures, institutions, and collective intentionality.</li>
+</ul>
+</section>
+<section id="contemporary-social-ontology" class="slide level2">
+<h2>Contemporary Social Ontology</h2>
+</section>
+<section id="ideal-and-non-ideal-social-ontology" class="slide level2">
+<h2>Ideal and Non-Ideal Social Ontology</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 45%">
+<col style="width: 54%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ideal Social Ontology</th>
+<th>Non-Ideal Social Ontology</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Analyzes social reality focusing on consensus, shared norms, and idealized structures assuming agents interacting in symmetric relations. Concerned with how social entities and institutions ought to function.</td>
+<td>Starts from the fact that agents in the social world are in positions of inequality and power differentials, emphasizes the contingent, conflictual, and historically situated nature of social reality.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="non-ideal-theory-and-social-ontology" class="slide level2">
+<h2>Non-Ideal Theory and Social Ontology</h2>
+<p>Non-ideal theory</p>
+</section>
+<section id="social-ontology-and-social-practice" class="slide level2">
+<h2>Social Ontology and Social Practice</h2>
+<ul>
+<li>Social ontology and social practice are closely intertwined, in my work I am focused particularly on the social practices of quantification, measurement, and machine learning.</li>
+<li>Quantification is a mode of social practice that involves the measurement and representation of social phenomena through numerical and categorical data. It shapes how social reality is perceived, analyzed, and acted upon, influencing both individual and collective behavior.</li>
+<li>Measurement is closely related to quantification, as it provides the tools and standards for assigning values to social phenomena, enabling comparison, evaluation, and decision-making.</li>
+<li>Machine learning, as a contemporary social practice, leverages quantification and measurement to model, predict, and intervene in social processes, raising important questions about the ontological and ethical implications of algorithmic governance and data-driven decision-making.</li>
+</ul>
+</section>
+<section id="the-proposal" class="slide level2">
+<h2>The Proposal</h2>
+</section>
+<section id="an-algebra-of-hesitant-social-ontology" class="slide level2">
+<h2>An Algebra of (Hesitant) Social Ontology</h2>
+<p><strong>What do we mean by an algebra?</strong></p>
+<p>A mathematical structure/logic/system that defines elements, and ways that those elements can be combined, transformed, and related to one another according to specific rules and operations.</p>
+</section>
+<section id="an-algebra-of-hesitant-social-ontology-1" class="slide level2">
+<h2>An Algebra of (Hesitant) Social Ontology</h2>
+<p><strong>What is an algebra of social ontology?</strong></p>
+<p>Using methods and the paradigm of applied category theory we can consider the entities and relationships investigated in social ontology as objects and structures that can be modeled categorically. This allows us to formalize the ways in which social entities interact, combine, and transform, providing a rigorous framework for analyzing social reality from a structural perspective.</p>
+</section>
+<section id="an-algebra-of-hesitant-social-ontology-2" class="slide level2">
+<h2>An Algebra of (Hesitant) Social Ontology</h2>
+<p><strong>What is hesitance?</strong></p>
+<p>Hesitance is a reminder not to mistake the map for the territory</p>
+</section>
+<section id="what-is-category-theory" class="slide level2 section-cover">
+<h2>What is Category Theory</h2>
+</section>
+<section id="the-categorical-paradigm" class="slide level2">
+<h2>The Categorical Paradigm</h2>
+<p>Category theory is a branch of mathematics that deals with abstract structures and relationships between them.</p>
+<p>It provides a framework for understanding different mathematical objects, their relationships, and the structure that emerges from these relationships.</p>
+<aside class="notes">
+<p>In the context of social ontology and conceptual frameworks, category theory can help formalize and analyze the relationships between various social entities and concepts.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="structure-and-relationships" class="slide level2 smaller">
+<h2>Structure and Relationships</h2>
+<div class="columns">
+<div class="column">
+<p>The language of categories is affectionately known as “abstract nonsense,” so named by Norman Steenrod. This term is essentially accurate and not necessarily derogatory: categories refer to “nonsense” in the sense that they are all about the “structure,” and not about the “meaning,” of what they represent.</p>
+<p>– Paulo Aluffi, Algebra: Chapter 0</p>
+</div><div class="column">
+<p><img data-src="images/IMG_0440.JPG"></p>
+</div></div>
 </section>
 <section id="section-2" class="slide level2 center">
 <h2></h2>
-<p>The language of categories is affectionately known as “abstract nonsense,” so named by Norman Steenrod. This term is essentially accurate and not necessarily derogatory: categories refer to “nonsense” in the sense that they are all about the “structure,” and not about the “meaning,” of what they represent.</p>
-<p>– Paulo Aluffi, Algebra: Chapter 0</p>
-</section>
-<section id="section-3" class="slide level2 center">
-<h2></h2>
+<div class="quote">
 <p>Mathematical objects are determined by–and understood by–the network of relationships they enjoy with all the other objects of their species.</p>
+<div class="attribution">
 <p>– Barry Mazur</p>
+</div>
+</div>
+</section>
+<section id="just-enough-set-theory-to-be-dangerous" class="slide level2 smaller">
+<h2>Just Enough Set Theory to be Dangerous</h2>
+<p>In category theory, we often need to reason about collections of objects and morphisms. Set theory provides a foundational framework for understanding these collections. Here are some key concepts:</p>
+<ul>
+<li><strong>Set</strong> A collection of distinct elements. <span class="math inline">\(S = \{x, y, z\}\)</span> we denote that <span class="math inline">\(x\)</span> is an element of <span class="math inline">\(S\)</span> by writing <span class="math inline">\(x \in S\)</span>. Sets can contain a finite or infinite number of elements and sets can contain other sets as elements.</li>
+<li><strong>Subset</strong> A set whose elements are all contained within another set. for example if <span class="math inline">\(S' = \{x, y\}\)</span> and <span class="math inline">\(S = \{x, y, z\}\)</span>, then <span class="math inline">\(S' \subseteq S\)</span>.</li>
+<li><strong>Union</strong> The set containing all elements from two sets. For example, if <span class="math inline">\(S = \{x, y, z\}\)</span> and <span class="math inline">\(T = \{y, z, w\}\)</span>, then <span class="math inline">\(S \cup T = \{x, y, z, w\}\)</span>.</li>
+<li><strong>Intersection</strong> The set containing only elements common to two sets. For example, if <span class="math inline">\(S = \{x, y, z\}\)</span> and <span class="math inline">\(T = \{y, z, w\}\)</span>, then <span class="math inline">\(S \cap T = \{y, z\}\)</span>.</li>
+</ul>
+</section>
+<section id="more-set-theory-concepts" class="slide level2">
+<h2>More Set Theory Concepts</h2>
+<ul>
+<li><strong>Cartesian Product</strong> The set of all ordered pairs from two sets. For example, if <span class="math inline">\(S = \{x, y\}\)</span> and <span class="math inline">\(T = \{1, 2\}\)</span>, then <span class="math inline">\(S \times T = \{(x, 1), (x, 2), (y, 1), (y, 2)\}\)</span>.</li>
+<li><strong>Cardinality</strong> The number of elements in a set.</li>
+<li><strong>Russell’s Paradox</strong> A paradox that arises from considering the set of all sets that do not contain themselves. Set’s are very philosophically rich and complex and have been the subject of extensive study in the foundations of mathematics by Frege, Russell, Godel, Cantor, and others.</li>
+</ul>
 </section>
 <section id="basic-concepts-of-category-theory" class="slide level2">
 <h2>Basic Concepts of Category Theory</h2>
@@ -336,15 +552,78 @@ Ngozi Harrison
 </section>
 <section id="a-quick-note-on-cardinality-and-paradoxes" class="slide level2">
 <h2>A quick note on cardinality and paradoxes</h2>
-<p>There is a difference between two kinds of categories in terms of their <em>size</em>. A category <span class="math inline">\(\mathcal C\)</span> is considered small if <span class="math inline">\(ob(\mathcal C)\)</span> and <span class="math inline">\(mor(\mathcal C)\)</span> are sets. Otherwise <span class="math inline">\(\mathcal C\)</span> is a large category. This helps us to avoid russell’s paradox as we will see in the next example.</p>
+<p>There is a difference between two kinds of categories in terms of their <em>size</em>. When we discuss categories we typically speak of <em>collections</em> of objects and morphisms rather than individual sets. We can distinguish between <em>small</em> and <em>large</em> categories based on this notion.</p>
+<p>A category <span class="math inline">\(\mathcal C\)</span> is considered <strong>small</strong> if <span class="math inline">\(ob(\mathcal C)\)</span> and <span class="math inline">\(mor(\mathcal C)\)</span> are sets. Otherwise <span class="math inline">\(\mathcal C\)</span> is a <strong>large</strong> category. This helps us to avoid russell’s paradox as we will see in the next example.</p>
 </section>
 <section id="morphisms" class="slide level2">
 <h2>Morphisms</h2>
-<p>Def: An Isomorphism in a category is a morphism <span class="math inline">\(f: X \to Y\)</span> for which there exists a morphism <span class="math inline">\(g:Y \to X\)</span> so that <span class="math inline">\(gf=1_x\)</span> and <span class="math inline">\(fg=1_y\)</span>. If there exists an isomorphism between objects <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> then we say they are isomorphic and write <span class="math inline">\(X \eqsim Y\)</span></p>
-<p>Def:</p>
+<p>There are several important kinds of morphisms in category theory that allow us to capture differnt kinds of relationships between objects and structure. These include <strong>isomorphisms</strong>, <strong>monomorphisms</strong>, <strong>epimorphisms</strong>, <strong>endomorphisms</strong>, and <strong>automorphisms</strong>.</p>
+</section>
+<section>
+<section id="isomorphisms" class="title-slide slide level1 center">
+<h1>Isomorphisms</h1>
+<div class="callout callout-note no-icon callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<p><strong>Definition</strong></p>
+</div>
+<div class="callout-content">
+<p>An <strong>Isomorphism</strong> in a category is a morphism <span class="math inline">\(f: X \to Y\)</span> for which there exists a morphism <span class="math inline">\(g:Y \to X\)</span> so that <span class="math inline">\(gf=1_x\)</span> and <span class="math inline">\(fg=1_y\)</span>. If there exists an isomorphism between objects <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> then we say they are isomorphic and write <span class="math inline">\(X \cong Y\)</span></p>
+</div>
+</div>
+</div>
+<p>An isomorphism generalizes the notion of a structure preserving reversible map between objects in a category.</p>
+<p>An isomorphism essentially indicates that two objects are structurally the same within the context of the category.</p>
+</section>
+<section id="monomorphisms-and-epimorphisms" class="slide level2">
+<h2>Monomorphisms and Epimorphisms</h2>
+<div class="callout callout-note no-icon callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<p><strong>Definition</strong></p>
+</div>
+<div class="callout-content">
+<p>A <strong>Monomorphism</strong> in a category is a morphism <span class="math inline">\(f: X \to Y\)</span> such that for any two morphisms <span class="math inline">\(g, h: Z \to X\)</span>, if <span class="math inline">\(f \circ g = f \circ h\)</span> then <span class="math inline">\(g = h\)</span>. Monomorphisms are the categorical analog of injective functions.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-note no-icon callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<p><strong>Definition</strong></p>
+</div>
+<div class="callout-content">
+<p>An <strong>Epimorphism</strong> in a category is a morphism <span class="math inline">\(f: X \to Y\)</span> such that for any two morphisms <span class="math inline">\(g, h: Y \to Z\)</span>, if <span class="math inline">\(g \circ f = h \circ f\)</span> then <span class="math inline">\(g = h\)</span>. Epimorphisms are the categorical analog of surjective functions.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="endomorphisms-and-automorphisms" class="slide level2">
+<h2>Endomorphisms and Automorphisms</h2>
+<div class="callout callout-note no-icon callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<p><strong>Definition</strong></p>
+</div>
+<div class="callout-content">
+<p>An <strong>Endomorphism</strong> in a category is a morphism <span class="math inline">\(f: X \to X\)</span> from an object to itself. Endomorphisms capture the idea of self-maps within a category.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-note no-icon callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<p><strong>Definition</strong></p>
+</div>
+<div class="callout-content">
+<p>An <strong>Automorphism</strong> in a category is an isomorphism from an object to itself. Automorphisms capture the idea of invertible self-maps within a category.</p>
+</div>
+</div>
+</div>
 </section>
 <section id="the-category-set" class="slide level2">
-<h2>the Category Set</h2>
+<h2>The Category Set</h2>
+<p>Within the category set: - <strong>Objects</strong> are sets. - <strong>Morphisms</strong> are functions between sets. - <strong>Composition</strong> is the usual composition of functions. - <strong>Identity Morphism</strong> for a set is the identity function on that set.</p>
 </section>
 <section id="functor" class="slide level2">
 <h2>Functor</h2>
@@ -352,6 +631,51 @@ Ngozi Harrison
 F(id_x) = id_{F(x)} \\
 F(g \circ f) = F(g) \circ F(f)
 \]</span></p>
+</section>
+<section id="universal-properties" class="slide level2">
+<h2>Universal Properties</h2>
+<p>Universal properties provide a way to define objects and morphisms in terms of their relationships with other objects and morphisms. They capture the essence of constructions that are unique up to a unique isomorphism.</p>
+</section>
+<section id="initial-and-terminal-objects" class="slide level2">
+<h2>Initial and Terminal Objects</h2>
+<ul>
+<li><strong>Initial Object</strong> An object <span class="math inline">\(I\)</span> such that for every object <span class="math inline">\(X\)</span>, there exists a unique morphism <span class="math inline">\(I \to X\)</span>.</li>
+<li><strong>Terminal Object</strong> An object <span class="math inline">\(T\)</span> such that for every object <span class="math inline">\(X\)</span>, there exists a unique morphism <span class="math inline">\(X \to T\)</span>.</li>
+</ul>
+</section>
+<section id="products-and-coproducts" class="slide level2 nostretch">
+<h2>Products and Coproducts</h2>
+<div class="columns">
+<div class="column">
+<p><strong>Product</strong></p>
+<p>An object <span class="math inline">\(P\)</span> together with projections <span class="math inline">\(\pi_1: P \to X\)</span> and <span class="math inline">\(\pi_2: P \to Y\)</span> such that for any object <span class="math inline">\(Q\)</span> with morphisms <span class="math inline">\(f: Q \to X\)</span> and <span class="math inline">\(g: Q \to Y\)</span>, there exists a unique morphism <span class="math inline">\(u: Q \to P\)</span> making the diagram commute.</p>
+</div><div class="column">
+<p><img data-src="images/product.svg" style="width:100.0%"></p>
+</div></div>
+</section>
+<section id="products-and-coproducts-1" class="slide level2">
+<h2>Products and Coproducts</h2>
+<div class="columns">
+<div class="column">
+<p><strong>Coproduct</strong></p>
+<p>An object <span class="math inline">\(X \coprod Y\)</span> together with injections <span class="math inline">\(i_1: X \to X \coprod Y\)</span> and <span class="math inline">\(i_2: Y \to X \coprod Y\)</span> such that for any object <span class="math inline">\(Q\)</span> with morphisms <span class="math inline">\(f: X \to Q\)</span> and <span class="math inline">\(g: Y \to Q\)</span>, there exists a unique morphism <span class="math inline">\(u: X \coprod Y \to Q\)</span> making the diagram commute..</p>
+</div><div class="column">
+<p><img data-src="images/coproduct.svg" style="width:100.0%"></p>
+</div></div>
+</section>
+<section id="a-concrete-example-defining-an-initial-object-within-a-poset" class="slide level2 smaller">
+<h2>A Concrete Example, Defining an initial object within a poset</h2>
+<p>Consider a poset <span class="math inline">\((P, \leq)\)</span> as a category where:</p>
+<ul>
+<li><strong>Objects</strong> are elements of <span class="math inline">\(P\)</span>.</li>
+<li><strong>Morphisms</strong> <span class="math inline">\(x \to y\)</span> exist if and only if <span class="math inline">\(x \leq y\)</span>.</li>
+</ul>
+<p>An <strong>initial object</strong> in this category is an element <span class="math inline">\(i \in P\)</span> such that for every <span class="math inline">\(x \in P\)</span>, <span class="math inline">\(i \leq x\)</span>. In other words, it is the least element of the poset.</p>
+<p>Similarly, a <strong>terminal object</strong> in this category is an element <span class="math inline">\(t \in P\)</span> such that for every <span class="math inline">\(x \in P\)</span>, <span class="math inline">\(x \leq t\)</span>. In other words, it is the greatest element of the poset.</p>
+<p>So if we consider the poset <span class="math inline">\((\mathbb N, \leq)\)</span>, the initial object is <span class="math inline">\(0\)</span> (the least element), and there is no terminal object since <span class="math inline">\(\mathbb N\)</span> has no greatest element. We can fully define this object based on it’s relationships to other objects not anything particular about 0 itself.</p>
+</section>
+<section id="limits-and-colimits" class="slide level2">
+<h2>Limits and Colimits</h2>
 </section></section>
 <section id="test" class="title-slide slide level1 center">
 <h1>test</h1>
@@ -362,36 +686,54 @@ F(g \circ f) = F(g) \circ F(f)
 </ul>
 </section>
 
+<section>
 <section id="contd" class="title-slide slide level1 center">
 <h1>contd</h1>
 <ul>
 <li><strong>Identity Morphism</strong> A morphism that acts as a neutral element for composition, associated with each object in a category.</li>
 </ul>
 </section>
-
-<section id="applied-category-theory" class="title-slide slide level1 center" data-background-color="#03057C">
-<h1>Applied Category Theory</h1>
-
-</section>
-
+<section id="applied-category-theory" class="slide level2 section-cover">
+<h2>Applied Category Theory</h2>
+</section></section>
 <section id="what-is-applied-category-theory" class="title-slide slide level1 center">
 <h1>What is Applied Category Theory</h1>
-<div class="columns">
-<div class="column">
 <p>Applied Category Theory seeks to leverage the structure and paradigm of category theory in other areas of scientific research</p>
-</div><div class="column">
-<p>Three themes</p>
+</section>
+
+<section>
+<section id="three-themes" class="title-slide slide level1 center">
+<h1>Three Themes</h1>
 <ul>
 <li>Category Theory as a Model of Models</li>
 <li>Compositionality</li>
 <li>Functorial Semantics</li>
 </ul>
-</div></div>
 </section>
-
+<section id="existing-applications-of-applied-category-theory" class="slide level2 smaller">
+<h2>Existing Applications of Applied Category Theory</h2>
+<ul>
+<li>Modeling complex systems in biology, physics, and computer science <span class="citation" data-cites="baezPhysicsTopologyLogic2010 baezCompositionalModelingStock2023">(<a href="#/references" role="doc-biblioref" onclick="">Baez and Stay 2010</a>; <a href="#/references" role="doc-biblioref" onclick="">Baez et al. 2023</a>)</span></li>
+<li>Knowledge Representation and reasoning</li>
+<li>Categorical Cybernetics</li>
+<li>Modeling deep learning architectures and neural networks. <span class="citation" data-cites="gavranovicFundamentalComponentsDeep2024 gavranovicPositionCategoricalDeep2024">(<a href="#/references" role="doc-biblioref" onclick="">Gavranović 2024</a>; <a href="#/references" role="doc-biblioref" onclick="">Gavranović et al. 2024</a>)</span></li>
+<li>Data migration and integration across heterogeneous systems.</li>
+<li>Natural Language Processing and Deep Learning <span class="citation" data-cites="bradleyStructureMeaningLanguage2024">(<a href="#/references" role="doc-biblioref" onclick="">Bradley et al. 2024</a>)</span></li>
+</ul>
+</section></section>
 <section id="category-theory-as-a-model-of-models" class="title-slide slide level1 center">
 <h1>Category Theory as a model of models</h1>
-
+<div class="callout callout-note no-icon callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<p><strong>Definition</strong></p>
+</div>
+<div class="callout-content">
+<p>Mathematical Model:</p>
+</div>
+</div>
+</div>
+<p>Spivak <span class="citation" data-cites="spivakCategoriesMathematicalModels2015">(<a href="#/references" role="doc-biblioref" onclick="">2015</a>)</span> argues that…</p>
 </section>
 
 <section id="compositionality" class="title-slide slide level1 center">
@@ -414,15 +756,155 @@ F(g \circ f) = F(g) \circ F(f)
 <p>Category theory shifts our perspective to describing and prescribing information objects to definings things by their structures and networks of relationships. Compositionality as assembling of local knowledges: Complex systems are assembled of smaller local subsystems and knowledge can be composed and translated across contexts.</p>
 </section>
 
+<section>
 <section id="categorical-information-science-cis-as-a-computational-modeling-tool-for-critical-social-inquiry" class="title-slide slide level1 center">
 <h1>Categorical Information Science (CIS) as a computational modeling tool for critical social inquiry</h1>
 
 </section>
+<section id="knowledge-representation-using-ologs" class="slide level2 section-cover">
+<h2>Knowledge Representation using Ologs</h2>
+</section>
+<section id="ologs" class="slide level2">
+<h2>Ologs</h2>
+<p>Ologs, developed by Spivak and Kent provide a framework for representing knowledge within a domain in a structured and formal manner.</p>
+<!-- They allow for the explicit representation of concepts and relationships, facilitating the translation of informal knowledge into a categorical and computationally tractable form. -->
+<p>Ologs consist of objects, drawn as boxes, and aspects, morphisms drawn as arrows, which represent relationships between the objects. Facts are statements about the commutativity of certain diagrams, ensuring consistency and coherence within the knowledge representation.</p>
+</section>
+<section id="components-of-an-olog" class="slide level2">
+<h2>Components of an olog</h2>
+<ul>
+<li><strong>Objects</strong> Represented as boxes, these denote the entities or concepts within the domain.</li>
+<li><strong>Aspects</strong> Represented as arrows, these denote the relationships or functions between objects.</li>
+<li><strong>Facts</strong> Statements about the commutativity of diagrams, ensuring consistency and coherence within the knowledge representation.</li>
+</ul>
+<p>Ologs define a conceptual schema for a domain</p>
+</section>
+<section id="example-olog" class="slide level2">
+<h2>Example Olog</h2>
 
-<section id="knowledge-representation-using-ologs" class="title-slide slide level1 center">
-<h1>Knowledge Representation using Ologs</h1>
+<img data-src="images/example-olog.svg" class="r-stretch"></section>
+<section id="what-can-you-do-with-ologs" class="slide level2">
+<h2>What can you do with Ologs</h2>
+</section></section>
+<section>
+<section id="from-ologs-to-attributed-c-sets" class="title-slide slide level1 center">
+<h1>From Ologs to Attributed C-Sets</h1>
 
 </section>
+<section id="formalizing-huey-p-newtons-theory-of-intercommunalism" class="slide level2 section-cover">
+<h2>Formalizing Huey P Newton’s Theory of Intercommunalism</h2>
+</section>
+<section id="introducing-intercommunalism" class="slide level2">
+<h2>Introducing Intercommunalism</h2>
+<p>Intercommunalism is a political and social theory developed by Newton in the later period of the Black Panther Party. Contemporary scholars such as Vasquez, Gipson, and Townes have argued that this theory constituted a prefiguring of modern critiques of racial capitalism, global communication, and data colonialism.</p>
+</section>
+<section id="the-social-ontology-of-intercommunalism" class="slide level2">
+<h2>The Social Ontology of Intercommunalism</h2>
+<p>Viewed from the perspective of social ontology, intercommunalism constitutes a nonideal, dialectical framework for rethinking the fundamental structures and relationships that underpin social life amidst technological and global transformations.</p>
+</section>
+<section id="tool-ecosystem" class="slide level2 section-cover">
+<h2>Tool Ecosystem</h2>
+</section>
+<section id="future-directions-and-open-questions" class="slide level2 section-cover">
+<h2>Future Directions and Open Questions</h2>
+<ul>
+<li>Search as Learning and Information Seeking as Socio-Cognitive Process: extend Brookes Fundamental equation of information science and models of search as learning using tools from applied category theory.</li>
+<li>From ologs and Attributed C sets to social logics via Topos Theory: Explore the potential of using toposes as a unifying framework for representing and reasoning about social structures, relationships, and logics in a categorical context.</li>
+<li></li>
+</ul>
+</section>
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-baezPhysicsTopologyLogic2010" class="csl-entry" role="listitem">
+Baez, John C., and Mike Stay. 2010. <em>Physics, Topology, Logic and Computation: A Rosetta Stone</em>. Vol. 813. <a href="http://arxiv.org/abs/0903.0340">http://arxiv.org/abs/0903.0340</a>.
+</div>
+<div id="ref-baezCompositionalModelingStock2023" class="csl-entry" role="listitem">
+Baez, John, Xiaoyan Li, Sophie Libkind, Nathaniel D. Osgood, and Evan Patterson. 2023. <span>“Compositional Modeling with Stock and Flow Diagrams.”</span> <em>Electronic Proceedings in Theoretical Computer Science</em> 380 (August): 77–96. <a href="https://doi.org/10.4204/EPTCS.380.5">https://doi.org/10.4204/EPTCS.380.5</a>.
+</div>
+<div id="ref-bradleyStructureMeaningLanguage2024" class="csl-entry" role="listitem">
+Bradley, Tai-Danae, Juan Luis Gastaldi, and John Terilla. 2024. <span>“The Structure of Meaning in Language: Parallel Narratives in Linear Algebra and Category Theory.”</span> <em>Notices of the American Mathematical Society</em> 71 (2): 1. <a href="https://doi.org/10.1090/noti2868">https://doi.org/10.1090/noti2868</a>.
+</div>
+<div id="ref-brandomSpiritTrustReading2019" class="csl-entry" role="listitem">
+Brandom, Robert. 2019. <em>A Spirit of Trust: A Reading of Hegel’s Phenomenology</em>. The Belknap Press of Harvard University Press.
+</div>
+<div id="ref-collinsIntroductionOxfordHandbook2026" class="csl-entry" role="listitem">
+Collins, Stephanie, Brian Epstein, Sally Haslanger, and Hans Bernhard Schmid. 2026. <span>“Introduction to the Oxford Handbook of Social Ontology.”</span> In <em>The Oxford Handbook of Social Ontology</em>, edited by Stephanie Collins, Brian Epstein, Sally Haslanger, and Hans Bernhard Schmid. Oxford University Press. <a href="https://doi.org/10.1093/9780197565124.003.0043">https://doi.org/10.1093/9780197565124.003.0043</a>.
+</div>
+<div id="ref-gavranovicFundamentalComponentsDeep2024" class="csl-entry" role="listitem">
+Gavranović, Bruno. 2024. <em>Fundamental Components of Deep Learning: A Category-Theoretic Approach</em>. <span>arXiv</span>:2403.13001. <span>arXiv</span>. <a href="https://doi.org/10.48550/arXiv.2403.13001">https://doi.org/10.48550/arXiv.2403.13001</a>.
+</div>
+<div id="ref-gavranovicPositionCategoricalDeep2024" class="csl-entry" role="listitem">
+Gavranović, Bruno, Paul Lessard, Andrew Dudzik, Tamara von Glehn, João G. M. Araújo, and Petar Veličković. 2024. <em>Position: Categorical Deep Learning Is an Algebraic Theory of All Architectures</em>. <span>arXiv</span>:2402.15332. <span>arXiv</span>. <a href="https://doi.org/10.48550/arXiv.2402.15332">https://doi.org/10.48550/arXiv.2402.15332</a>.
+</div>
+<div id="ref-spivakCategoriesMathematicalModels2015" class="csl-entry" role="listitem">
+Spivak, David I. 2015. <em>Categories as Mathematical Models</em>. <span>arXiv</span>:1409.6067. <span>arXiv</span>. <a href="https://doi.org/10.48550/arXiv.1409.6067">https://doi.org/10.48550/arXiv.1409.6067</a>.
+</div>
+</div>
+</section>
+<section id="appendix" class="slide level2 section-cover">
+<h2>Appendix</h2>
+</section>
+<section id="diagram-examples" class="slide level2" data-background-color="#03057C">
+<h2>Diagram Examples</h2>
+</section></section>
+<section>
+<section id="commutative-diagrams" class="title-slide slide level1 center">
+<h1>Commutative Diagrams</h1>
+
+<img data-src="images/commutative-square.svg" class="r-stretch"></section>
+<section id="composition-of-morphisms" class="slide level2">
+<h2>Composition of Morphisms</h2>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart LR
+  X((X)) --&gt;|f| Y((Y))
+  Y --&gt;|g| Z((Z))
+  X --&gt;|g ∘ f| Z
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>The composite <span class="math inline">\(g \circ f\)</span> follows the same path from <span class="math inline">\(X\)</span> to <span class="math inline">\(Z\)</span> as <span class="math inline">\(f\)</span> followed by <span class="math inline">\(g\)</span>.</p>
+</section>
+<section id="an-olog-style-diagram" class="slide level2">
+<h2>An Olog-Style Diagram</h2>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart LR
+  Participation["a participation"] --&gt;|"has participant"| Person["a person"]
+  Participation --&gt;|"is in"| Practice["a social practice"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>An illustrative schema: each participation has one participant and occurs in one social practice.</p>
+</section>
+<section id="a-commutative-square" class="slide level2">
+<h2>A Commutative Square</h2>
+<p><span class="math display">\[
+\begin{array}{ccc}
+X &amp; \xrightarrow{f} &amp; Y \\
+\downarrow{h} &amp; &amp; \downarrow{k} \\
+Z &amp; \xrightarrow{g} &amp; W
+\end{array}
+\qquad k \circ f = g \circ h
+\]</span></p>
+<p>Both paths from <span class="math inline">\(X\)</span> to <span class="math inline">\(W\)</span> have the same composite.</p>
+
+</section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
@@ -479,7 +961,7 @@ F(g \circ f) = F(g) \circ F(f)
         progress: true,
 
         // Display the page number of the current slide
-        slideNumber: false,
+        slideNumber: 'c/t',
 
         // 'all', 'print', or 'speaker'
         showSlideNumber: 'all',
