@@ -79,7 +79,7 @@ The motivation behind this work is to explore the interplay between hesitance, s
 
 
 
-## Machine Learning Hesitant: Asymptotic Thinking, Data, and the Politics of Measurement 
+## Machine Learning Hesitant: Asymptotic Thinking, Data, and the Politics of Measurement {.smaller}
 
 ::: {.notes}
 - RQ1: What hidden assumptions inform normative practices in the application of machine learning and statistical techniques when investigating social phenomena?
@@ -276,7 +276,7 @@ Conceptual schemes refer to the frameworks or systems of concepts through which 
 
 Tsou [-@tsouConceptualSchemesConventionalism2026] argues that Kuhnian paradigms are one example of another name for conceptual schemes
 
-## Non-Ideal Theory and Social Ontology
+## Non-Ideal Theory and Social Ontology {.smaller}
 Ideal theory refers to "theorizing that aims to characterize ideal or perfect justice" [@barrettIdealNonIdealTheory2026].
 
 Philosopher Charles Mills [-@millsIdealTheoryIdeology2005] argues that ideal theory assumes:
@@ -321,7 +321,7 @@ Ontologies support explicit specification and structured reasoning.
 
 For examples of ontologies see [Good Ontologies](https://www.w3.org/wiki/Good_Ontologies)
 
-## Fundamental Ontology and Formal Ontologies
+## Fundamental Ontology and Formal Ontologies {.smaller}
 
 Hui [-@huiExistenceDigitalObjects2016] argues that ontology and ontologies can be understood using Gaston Bachelard's notion of orders of magnitude. Digital objects exist across multiples scales of materiality.
 
@@ -834,7 +834,7 @@ This is an exploratory case, not a completed model. My immediate next step is to
 - Integrating Computational and Visual Approaches: Investigate how CatColab and Catlab.jl can complement each other in the modeling workflow, combining visual prototyping with computational analysis.
 
 
-## Extending beyond Ologs 
+## Extending beyond Ologs {.smaller}
 Category theory, as a model of models, can be useful beyond ologs for representing and reasoning about complex social structures, systems and relationships.
 
 There is a need to represent dynamics within social systems and model complex entities as dynamic adaptive systems that evolve over time. 
