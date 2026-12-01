@@ -26,6 +26,10 @@ title-slide-attributes:
 7. Computational Tool Ecosystem
 8. Conclusion and Future Directions
 
+::: {.notes}
+How do we come to discover and learn concepts? How do these concepts inform our reasoning and the study of social problems? How can we uncover and critically analyze latent assumptions and conceptual structures that inform our reasoning and social inquiry? In this talk I will share in progress work emerging out of my dissertation and research across information science, philosophy, pedagogy, and quantitative research and methodologies. This work in split across the following core themes: 1) Investigating hidden assumptions and epistemologies that inform the implementation of machine learning and quantitative methods 2) Information seeking and search-as-learning; theorizing and designing systems that facilitating search and information seeking as a mode of critical thinking and personal knowledge management (PKM). Both of these research trajectories converge on the role that concepts play within reasoning, and formal modeling and critical analysis of social ontologies. First I will walk through the philosophical and critical frameworks that guide my approach. Next I will frame this project within the wider research agenda which I call "categorical information science" combining concepts from applied category theory, an emerging area of contemporary mathematics, and knowledge representation and formal ontology techniques from information science. Finally, I will discuss tools and my current tech stack I am using to implement and explore these ideas.
+
+::: 
 
 
 ## {.center}
@@ -41,10 +45,10 @@ To us power is, first of all, the ability to define phenomena, and secondly the 
 ::: {.columns}
 
 ::: {.column}
-![](images/images(14).jpg)
+![](images/images(14).jpg){fig-align="center"}
 :::
 ::: {.column}
-![](images/IMG_0440.JPG)
+![](images/IMG_0440.JPG){fig-align="center"}
 :::
 :::
 
@@ -68,29 +72,47 @@ The motivation behind this work is to explore the interplay between hesitance, s
 ::: {.column}
 **Search as Learning, Personal Knowledge Management, and Information Seeking as Socio-Cognitive (Cybernetic???) Process**
 
-  My secondary research trajectory lies in examining how individuals and communities engage with information and knowledge within learning contexts, emphasizing the role of search as a cognitive and social process. The goal is to build theoretical models and systems that support shifts within knowedge structures and conceptual understanding.
+  My secondary research trajectory lies in examining how individuals and communities engage with information and knowledge within learning contexts, emphasizing the role of search as a cognitive and social process. The goal is to build theoretical models and systems that support shifts within knowledge structures and conceptual understanding.
   
 :::
 :::
 
 
 
-## Machine Learning Hesitant: Asymptotic Thinking, Data, and the Politics of Measurement {.smaller}
+## Machine Learning Hesitant: Asymptotic Thinking, Data, and the Politics of Measurement 
+
+::: {.notes}
 - RQ1: What hidden assumptions inform normative practices in the application of machine learning and statistical techniques when investigating social phenomena?
 - RQ2: How do hidden assumptions and normative practices impact the application of machine learning and statistical methods in investigating social phenomena?
-- Case Study 1 - Critical analysis of the i.i.d. assumption within statistics and machine learning libraries and social implications of i.i.d. thinking
-- Case Study 2 - Reverse Engineering of Hidden Markov Models and comparative epistemology of information across psychometrics, cybernetics, and statistics
--  Case study 3 - Computationa Critical Technocultural Discourse Analysis of government documents and public comments regarding Statistical Policy no.15 regarding collection of race data
+:::
 
-## Search as Learning
-Growing interdisciplinary field and body of research emerging from HCI and information science focused on building search interfaces that encourage and facilitate learning
+**Case Study 1**
+Critical analysis of the i.i.d. assumption within statistics and machine learning libraries and social implications of i.i.d. thinking
+
+**Case Study 2**
+Reverse Engineering of Hidden Markov Models and comparative epistemology of the concept of information across psychometrics, cybernetics, and statistics
+
+**Case study 3**
+Computational Critical Technocultural Discourse Analysis of government documents and public comments on Statistical Policy no.15 regarding collection of race data
+
+## Search as Learning {.smaller}
+Growing interdisciplinary field emerging from information seeking and information retrieval research alongside from HCI and education research focused on building search interfaces that encourage and facilitate learning [@urgoSearchLearning2025a].
+
+Questions:
+
+- How do individuals and communities engage with information and knowledge during search processes?
+- What cognitive and social mechanisms underlie search as a learning activity?
+- How do critical theories of search and a political economy of search platforms inform the theorization of the conditions under which users and communities attempt to achieve learning objectives during search processes?
+
+**Observation** Many theories and models of search as learning are grounded in a neo-Kantian framework of cognition inherited via Jean Piaget's theories of cognititve development. 
+
 
 ## Personal Knowledge Management
 Personal Knowledge management (PKM) refers to a body of practices, tools and communities for building personal archives and networks systems of knowledge. 
 
 Methods
 
-- Zettlekasten
+- Zettelkasten
 
 Tools
 
@@ -99,7 +121,7 @@ Tools
 - Notion
 
 ## Bringing it all Together {.center}
-![](images/board.jpg){}
+![](images/board.jpg){fig-align="center"}
 
 ## Converging Themes
 - Hesitance, Asymptotic Thinking, and the limits of formalization
@@ -115,42 +137,74 @@ Tools
 
 ## Philosophical Preliminaries {.section-cover}
 
-## Concepts - A Core Philosophical Notion {.smaller}
+## Concepts {.smaller}
+#### A Core Philosophical Notion 
 
-Concepts are a often considered to be the fundamental unit of thought. Philosophy is deeply concerned with the nature, formation, an role of concepts in structuring knowledge, thought and experience.
+Concepts are often considered to be the fundamental unit of thought. Philosophy is deeply concerned with the nature, formation, and role of concepts in structuring knowledge, thought and experience.
 
 What is particular to philosophy is that the object of analysis and the tool for analysis is in many cases one and the same. Concepts are the tools that we use to structure and reason about the world, which appears to us as conceptually mediated. 
 
-This dual role of concepts as both the subject and instrument of philosophical inquiry underscores their centrality in understanding the structure of knowledge and social reality.
+This dual role of concepts as both the object and instrument of philosophical inquiry underscores their centrality in understanding the structure of knowledge and social reality.
 
 
 ## Historical Perspectives on Concepts
-Many philosophers have keenly focused on concepts and their role within thinking and reasoning. Here we focus on Kant, Frege, Hegel, and Brandom to provide four different systematic approaches to the nature and function of concepts.
+Many philosophers have keenly focused on concepts and their role within thinking and reasoning. Here I focus on **Kant**, **Frege**, **Hegel**, and **Brandom** to provide four different systematic approaches to the nature and function of concepts.
 
-## Kant (1724-1804) - The Role of Concepts in Structuring Experience
+## Immanuel Kant (1724-1804) {.smaller}
+#### Transcendental Idealism and The Role of Concepts in Structuring Experience
 
 Kantian philosophy emphasizes the role of concepts in structuring our experience of the world. Our ability to grasp experience is mediated by a priori concepts called the categories that structure the conditions of possibility for experience itself and reason.
 
-
-## Hegel (1770-1831) - The Concept (Begriff) and DialecticalDevelopment
-
-- **Hegel** Hegelian philosophy views concepts as dynamic and evolving within the context of historical and social development. The Concept (Begriff) is central to understanding the development of thought and reality in Hegel's system.
+> “everything intuited in space or in time, hence all objects of an experience possible for us, are nothing but appearances, i.e., mere representations, which, as they are represented, as extended beings or series of alterations, have outside our thoughts no existence grounded in itself. This doctrinea I call transcendental idealism.” [@guyerKantCritiquePure2025 p. 475]
 
 
-## Frege (1848-1925) - Concepts and Logic
+## G.W.F Hegel (1770-1831)
+#### The Concept (Begriff) and Dialectical Development
 
-Frege's work in logic and the philosophy of language emphasizes the distinction between concepts and objects. Concepts, for Frege, are functions that map objects to truth values, and understanding their logical structure is crucial for rigorous reasoning and the foundation of mathematics.
+::: {.columns}
+::: {.column}
+Hegelian philosophy views concepts as dynamic and evolving within the context of historical and social development. The Concept (Begriff) is central to understanding the development of thought and reality in Hegel's system.
+:::
+::: {.column}
+![Source: https://hegel.net/en/e1.htm](images/sol-triangle.png){fig-align="center"}
+:::
+
+:::
 
 
-## Brandom (b. 1950) - Inferentialism and the Social Dimension of Concepts
 
-In *A Spirit of Trust*, Brandom [-@brandomSpiritTrustReading2019] focuses on the inferential role of concepts in our discursive practices, highlighting the social dimension of conceptual understanding and the role of norms in guiding our use of concepts . Brandom situates his project as influenced by all of the following thinkers in addition to his training within American Pragmatism under Richard Rorty.
+## Gottlob Frege (1848-1925)
+#### Concepts and Logic
+
+Frege's work in logic and the philosophy of language emphasizes the distinction between concepts and objects. His seminal text the **Begriffsschrift** (1879), which translates to *concept writing*, laid the foundation for modern formal logic and analysis of conceptual structures. 
+
+Concepts, for Frege, are functions that map objects to truth values, and understanding their logical structure is crucial for rigorous reasoning and the foundation of mathematics.
 
 
-## Pedagogy of the Concept
-Deleuze and Guattari: Conceptual Personae and the Rhizome
+## Robert Brandom (b. 1950) {.smaller}
+#### Inferentialism and the Social Dimension of Concepts
 
-## Conceptual Desedimentation and the Conceptual Work of Black/Africana Philosophy
+::: {.columns}
+
+::: {.column}
+In *A Spirit of Trust*, Brandom [-@brandomSpiritTrustReading2019] focuses on the inferential role of concepts in discursive practice. He draws primarily on Hegel, alongside Kant and Frege, and on his training in American Pragmatism with Richard Rorty.
+
+![](images/brandom.jpg){width=40% fig-align="center"}
+:::
+
+::: {.column}
+**Important ideas**
+
+- Concepts are defined by their inferential roles within discursive practices.
+- The social dimension of conceptual understanding emphasizes the role of norms and communal practices in shaping meaning.
+- Conceptual content is not fixed but evolves through social interactions and normative commitments.
+- Understanding concepts requires examining the inferential connections and the social context in which they are used.
+:::
+
+:::
+
+
+## Conceptual Desedimentation, Theorizing and the Conceptual Work of Black/Africana Philosophy {.smaller}
  
 ::: {style="text-align: center;"}
 "We must desediment"  (Chandler 1)
@@ -165,33 +219,34 @@ Conceptual desedimentation challenges the apparent stability of bedrock concepts
 ::: 
 
 ::: {.column} 
-Nahum Chandler's concept of a paraontology is an example of an important intervention and explication of how Black Thought and Black study desediments philosophical concepts and methods. 
+**Nahum Chandler**, **Fred Moten**, **Denise Ferreira da Silva**, **Sylvia Wynter** and other Black thinkers engage in conceptual desedimentation, challenging established philosophical concepts and methods from the perspective of Black thought and Africana philosophy.
 
 :::
 :::
 
-## Social Ontology
+## Social Ontology {.smaller}
 
 ::: {.columns}
 ::: {.column}
-- "Social ontology is the philosophical field concerned with the nature and existence of social things and phenomena." [@collinsIntroductionOxfordHandbook2026]
+> "Social ontology is the philosophical field concerned with the nature and existence of social things and phenomena." [@collinsIntroductionOxfordHandbook2026]
+
 - Focused on the nature and existence of the social world and phenomena that can be said to make up the social world.
-- Not necessarily concerned with the behavior of social phenoneman but rather what social entities are such that they exist and exhibit such behavior. 
-- Social ontology thus investigates the fundamental categories and structures that constitute the social world.
+- Not necessarily concerned with the behavior of social phenomena but rather what social entities are such that they exist and exhibit such behavior. 
+- Investigates the fundamental categories, structures, and relations that constitute the social world.
 :::
 
 ::: {.column}
-![](images/handbook-social-ontology.jpg){width=50%}
+![](images/handbook-social-ontology.jpg){width=50% fig-align="center"}
 :::
 :::
 ## Key Questions in Social Ontology {.smaller}
-Collins et al [@collinsIntroductionOxfordHandbook2026] distinguish between two types of questions in social ontology.
+Collins et al [-@collinsIntroductionOxfordHandbook2026] distinguish between two types of questions in social ontology.
 
 ::: {.columns}
 
 
 ::: {.column}
-#### Constituitive Questions
+#### Constitutive Questions
 
 - What is a social thing? 
 - What are the fundamental categories and structures that constitute the social world?
@@ -204,39 +259,86 @@ Collins et al [@collinsIntroductionOxfordHandbook2026] distinguish between two t
 
 - What puts the social world and social entities in place?
 - Given a specific property that we would ascribe to a social phenomena, what makes this a defining attribute of the kind of social entity or phenomenon that it is?
-- How do social entities and phenomena come into being and maintain their existence within the social world?
-- What are the mechanisms or processes through which social structures and institutions are generated and sustained?
-- What generates and sustains the ontological status of social categories, entities, and phenomena?
+- What are the mechanisms or processes through which social categories, entities, and phenomena are generated and sustained?
 
 :::
 :::
 
 ## Historical Background of Social Ontology
-- The term and philosophical field is relatively new, but the core questions and investigations are ancient and inherently interdisciplinary, drawing from philosophy, sociology, anthropology, and other social sciences.
-- Early social ontology can be traced back to classical philosophy, where thinkers like Aristotle and Plato explored the nature of social entities and their roles within society.
-- In the modern era, social ontology has been influenced by the works of Hegel, Durkheim, and Searle, among others, who have contributed to our understanding of social structures, institutions, and collective intentionality.
 
-## Contemporary Social Ontology
+The term and philosophical field is relatively new, but the core questions and investigations are ancient and inherently interdisciplinary, drawing from philosophy, sociology, anthropology, and other social sciences.
+
+Schmid [-@schmidSocialOntologyPreHistories2026] traces the first occurrence of the label "social ontology" in print to 1844.
 
 
-## Ideal and Non-Ideal Social Ontology
+## Conceptual Schemes
+Conceptual schemes refer to the frameworks or systems of concepts through which we interpret and understand the social world.
+
+Tsou [-@tsouConceptualSchemesConventionalism2026] argues that Kuhnian paradigms are one example of another name for conceptual schemes
+
+## Non-Ideal Theory and Social Ontology
+Ideal theory refers to "theorizing that aims to characterize ideal or perfect justice" [@barrettIdealNonIdealTheory2026].
+
+Philosopher Charles Mills [-@millsIdealTheoryIdeology2005] argues that ideal theory assumes:
+
+- An idealized social ontology
+- Idealized capacities and capabilities of social agents
+- Silence on Oppression
+- Ideal social institutions
+- An idealized cognitive sphere
+- Strict Compliance
+
+## Critique of Ideal Theory {.smaller}
+::: {.quote}
+“Ideal theory, I would contend, is really an ideology, a distortional complex of ideas, values, norms, and beliefs that reflects the nonrepresentative interests and experiences of a small minority of the national population-middle-to-upper-class white males-who are hugely over-represented in the professional philosophical population.” (Mills, 2005, p. 172)
+:::
+
+
+## Ideal and Non-Ideal Social Ontology {.smaller}
+Drawing on the work of Asta [-@astaNonidealSocialOntology2025] and Mills [-@millsIdealTheoryIdeology2005] we can distinguish between ideal and non-ideal social ontology.
 
 | Ideal Social Ontology | Non-Ideal Social Ontology |
 |----------------------|--------------------------|
 | Analyzes social reality focusing on consensus, shared norms, and idealized structures assuming agents interacting in symmetric relations. Concerned with how social entities and institutions ought to function. | Starts from the fact that agents in the social world are in positions of inequality and power differentials, emphasizes the contingent, conflictual, and historically situated nature of social reality. |
 
-## Non-Ideal Theory and Social Ontology
-Non-ideal theory
 
 
-## Social Ontology and Social Practice
+
+## Social Ontology and Social Practice {.smaller}
 - Social ontology and social practice are closely intertwined, in my work I am focused particularly on the social practices of quantification, measurement, and machine learning. 
-- Quantification is a mode of social practice that involves the measurement and representation of social phenomena through numerical and categorical data. It shapes how social reality is perceived, analyzed, and acted upon, influencing both individual and collective behavior.
-- Measurement is closely related to quantification, as it provides the tools and standards for assigning values to social phenomena, enabling comparison, evaluation, and decision-making.
-- Machine learning, as a contemporary social practice, leverages quantification and measurement to model, predict, and intervene in social processes, raising important questions about the ontological and ethical implications of algorithmic governance and data-driven decision-making.
+- **Quantification** is a mode of social practice that involves the measurement and representation of social phenomena through numerical and categorical data. It shapes how social reality is perceived, analyzed, and acted upon, influencing both individual and collective behavior.
+- **Measurement** is closely related to quantification, as it provides the tools and standards for assigning values to social phenomena, enabling comparison, evaluation, and decision-making.
+- **Machine learning**, as a contemporary social practice, leverages quantification and measurement to model, predict, and intervene in social processes, raising important questions about the ontological and ethical implications of algorithmic governance and data-driven decision-making.
 
 
-## The Proposal
+## Ontology in Information Science
+
+> "a specification of a conceptualization" [@gruberTranslationApproachPortable1993]
+
+Within information science, ontology refers to the description, representation, and formalization of the entities, concepts, and relationships that constitute a particular domain of knowledge.
+
+Ontologies support explicit specification and structured reasoning.
+
+For examples of ontologies see [Good Ontologies](https://www.w3.org/wiki/Good_Ontologies)
+
+## Fundamental Ontology and Formal Ontologies
+
+Hui [-@huiExistenceDigitalObjects2016] argues that ontology and ontologies can be understood using Gaston Bachelard's notion of orders of magnitude. Digital objects exist across multiples scales of materiality.
+
+Fundamental Ontology and Formal Ontologies are mutually constitutive and relational, formal ontologies are artifacts of human attempting to make explicit the structures and relationships that underlie social reality. The affordances of formal ontologies then enable structured reasoning and computationally mediated intersubjectivity (collaboration, reasoning, social inquiry and methodology).
+
+## The Proposal {.section-cover}
+An Algebra of Social Ontology
+
+
+## The Seeds of this Idea
+In **The Joy of Abstraction** Eugenia Cheng [-@chengJoyAbstractionExploration2022] uses several *social* examples to teach core ideas of category theory. I was inspired to take this beyond helpful pedagogical examples to explore how category theory can be used in theorizing social ontology.
+
+![](/images/cheng.jpg){fig-align="center"}
+
+## Privilege as a Commutative Diagram
+![Source: [@chengJoyAbstractionExploration2022 pg 65]](images/privilege.png){fig-align="center"}
+
 
 ## An Algebra of (Hesitant) Social Ontology
 
@@ -254,7 +356,10 @@ Using methods and the paradigm of applied category theory we can consider the en
 
 **What is hesitance?** 
 
-Hesitance is a reminder not to mistake the map for the territory
+Hesitance is a reminder not to mistake the map for the territory informed by the philosophy of science of Du Bois.
+
+Categorical models can make some ontological commitments explicit and composable, but they do not make those commitments neutral or true
+
 
 
 ## What is Category Theory {.section-cover}
@@ -286,7 +391,7 @@ they represent.
 
 :::
 ::: {.column}
-![](images/IMG_0440.JPG)
+![](images/IMG_0440.JPG){fig-align="center"}
 :::
 
 :::
@@ -314,7 +419,8 @@ In category theory, we often need to reason about collections of objects and mor
 ## More Set Theory Concepts
 - **Cartesian Product** The set of all ordered pairs from two sets. For example, if $S = \{x, y\}$ and $T = \{1, 2\}$, then $S \times T = \{(x, 1), (x, 2), (y, 1), (y, 2)\}$.
 - **Cardinality** The number of elements in a set.
-- **Russell's Paradox** A paradox that arises from considering the set of all sets that do not contain themselves. Set's are very philosophically rich and complex and have been the subject of extensive study in the foundations of mathematics by Frege, Russell, Godel, Cantor, and others.
+- **Russell's Paradox** A paradox that arises from considering the set of all sets that do not contain themselves. Sets are philosophically rich and complex and have been the subject of extensive study in the foundations of mathematics by Frege, Russell, Gödel, Cantor, and others.
+
 
 ## Basic Concepts of Category Theory
 
@@ -329,6 +435,43 @@ In category theory, we often need to reason about collections of objects and mor
 - For each object $X$ in a category $C$, there exists an identity morphism $\text{id}_X: X \to X$ 
 
 - For any two morphisms $f: X \to Y$ and $g: Y \to Z$ in a category $C$, there exists a composition morphism $g \circ f: X \to Z$ satisfying associativity and identity properties.
+
+The identity is a do-nothing arrow: composing with it leaves a morphism unchanged. Associativity means that for three composable arrows, grouping the compositions differently gives the same result:
+
+$$
+\mathrm{id}_Y \circ f = f = f \circ \mathrm{id}_X, \qquad
+h \circ (g \circ f) = (h \circ g) \circ f.
+$$
+
+## Composition: Paths Become Morphisms
+
+![](images/category-composition.svg){width=70% fig-align="center"}
+
+Following $f$ and then $g$ gives a composite morphism from $A$ to $C$.
+
+## Commutativity
+
+::: {.columns}
+
+::: {.column}
+The square commutes when both routes from $X$ to $W$ have the same composite:
+
+$$
+k \circ f = g \circ h
+$$
+
+This equality is an assertion within the model, not proof that the assertion is true of the social world.
+:::
+
+::: {.column}
+![](images/commutative-square.svg){width="100%" fig-align="center"}
+:::
+
+:::
+
+::: {.notes}
+Commutativity lets us record a consistency claim: applying $f$ and then $k$ gives the same modeled result as applying $h$ and then $g$. In social modeling, the equality itself requires justification and can be challenged or revised.
+:::
 
 
 ## Common Mathematical Domains and the Categorical Viewpoint
@@ -345,7 +488,9 @@ Topology | $\text{Top}$ | Topological Spaces | Continuous Maps
 ## A quick note on cardinality and paradoxes
 There is a difference between two kinds of categories in terms of their *size*. When we discuss categories we typically speak of *collections* of objects and morphisms rather than individual sets. We can distinguish between *small* and *large* categories based on this notion.
 
-A category $\mathcal C$ is considered **small** if $ob(\mathcal C)$ and $mor(\mathcal C)$ are sets. Otherwise $\mathcal C$ is a **large** category. This helps us to avoid russell's paradox as we will see in the next example. 
+A category $\mathcal C$ is considered **small** if $ob(\mathcal C)$ and $mor(\mathcal C)$ are sets. Otherwise $\mathcal C$ is a **large** category. 
+
+Essentially in small categories both the collection of objects and collection of morphisms are sets, meaning they can be treated within the usual framework of set theory.
 
 
 ## Morphisms
@@ -364,11 +509,11 @@ An isomorphism essentially indicates that two objects are structurally the same 
 
 ## Monomorphisms and Epimorphisms
 ::: {.callout-note title="Definition" icon="false"}
-A **Monomorphism** in a category is a morphism $f: X \to Y$ such that for any two morphisms $g, h: Z \to X$, if $f \circ g = f \circ h$ then $g = h$. Monomorphisms are the categorical analog of injective functions.
+A **Monomorphism** in a category is a morphism $f: X \to Y$ such that for any two morphisms $g, h: Z \to X$, if $f \circ g = f \circ h$ then $g = h$. Monomorphisms are the categorical generalizations of injective functions in $\text{Set}$.
 :::
 
 ::: {.callout-note title="Definition" icon="false"}
-An **Epimorphism** in a category is a morphism $f: X \to Y$ such that for any two morphisms $g, h: Y \to Z$, if $g \circ f = h \circ f$ then $g = h$. Epimorphisms are the categorical analog of surjective functions.
+An **Epimorphism** in a category is a morphism $f: X \to Y$ such that for any two morphisms $g, h: Y \to Z$, if $g \circ f = h \circ f$ then $g = h$. Epimorphisms are the categorical generalizations of surjective functions in $\text{Set}$.
 :::
 
 ## Endomorphisms and Automorphisms
@@ -392,6 +537,14 @@ Within the category set:
 - **Composition** is the usual composition of functions.
 - **Identity Morphism** for a set is the identity function on that set.
 
+## Functions Connect Sets {.smaller}
+
+A function assigns **exactly one output** to each input. For example:
+
+![](images/finite-set-functions.svg){width=78% fig-align="center"}
+
+Let $f(a)=1$, $f(b)=1$, $f(c)=2$, $g(1)=\mathrm{red}$, and $g(2)=\mathrm{blue}$. Then $g \circ f$ sends each element of $A$ to its final color in $C$.
+
 ## Functor
 A functor $F: A \to B$ maps  objects and morphisms while preserving identities and composition: 
 $$
@@ -399,9 +552,18 @@ F(id_x) = id_{F(x)} \\
 F(g \circ f) = F(g) \circ F(f)
 $$
 
+Think of a functor as a structure-preserving translation between categories mapping objects to objects and morphisms to morphisms while preserving the categorical structure.
+
 
 ## Universal Properties
 Universal properties provide a way to define objects and morphisms in terms of their relationships with other objects and morphisms. They capture the essence of constructions that are unique up to a unique isomorphism.
+
+**Examples Include:**
+
+
+- Initial and terminal objects
+- Products and coproducts
+- More constructions that are out of scope for today
 
 ## Initial and Terminal Objects
 
@@ -417,7 +579,7 @@ An object $P$ together with projections $\pi_1: P \to X$ and $\pi_2: P \to Y$ su
 :::
 
 ::: {.column}
-![](images/product.svg){width="100%"}
+![](images/product.svg){width="100%" fig-align="center"}
 :::
 :::
 
@@ -431,7 +593,7 @@ An object $X \coprod Y$ together with injections $i_1: X \to X \coprod Y$ and $i
 :::
 
 ::: {.column}
-![](images/coproduct.svg){width="100%"}
+![](images/coproduct.svg){width="100%" fig-align="center"}
 :::
 :::
 
@@ -448,20 +610,6 @@ Similarly, a **terminal object** in this category is an element $t \in P$ such t
 
 So if we consider the poset $(\mathbb N, \leq)$, the initial object is $0$ (the least element), and there is no terminal object since $\mathbb N$ has no greatest element. We can fully define this object based on it's relationships to other objects not anything particular about 0 itself.
 
-
-## Limits and Colimits
-
-
-
-# test 
-- **Object** An entity within a category.
-- **Morphism** A directed relationship (arrow) between two objects in a category.
-- **Composition** The process of combining two morphisms to form a new morphism.
-
-
-
-# contd
-- **Identity Morphism** A morphism that acts as a neutral element for composition, associated with each object in a category.
 
 ## Applied Category Theory {.section-cover}
 
@@ -486,29 +634,42 @@ Applied Category Theory seeks to leverage the structure and paradigm of category
 - Natural Language Processing and Deep Learning [@bradleyStructureMeaningLanguage2024]
 
 
-# Category Theory as a model of models
+## Category Theory as a model of models {.smaller}
 ::: {.callout-note title="Definition" icon="false"}
-Mathematical Model: 
+A Mathematical Model is a formal representation of a system of phenomena that foregrounds certain aspects and abstracts away others.
 :::
 
-Spivak [-@spivakCategoriesMathematicalModels2015] argues that...
+Spivak [-@spivakCategoriesMathematicalModels2015] proposes three philosophical postulates for mathematical models which he argues make category theory a suitable universal modeling language for modeling models.
 
-# Compositionality
-"mathematicians do not study objects but relations between objects" -- Poincare
+1) Modeling a subject is foregrounding certain observable aspects, then formalizing these aspects and relationships between them. 
+2) The value of a model is determined by the extent to which users' interactions with the subject are successfully mediated by the model.
+3) A model is known only by its relationship with other models.
+
+::: {.notes}
+Spivak explicitly grounds this argument within a kantian and somewhat pragmatist philosophical framework which presupposes a fairly representational view of concepts and knowledge. 
+:::
+
+## Compositionality
+> "Mathematicians do not study objects but relations between objects" -- Poincare
+
 Compositionality focuses on how complex behavior and structures can be assembled out of simpler parts. 
 
-# Functorial Semantics
+::: {.notes}
+Turns our focus from attempting to comprehend the whole to understanding parts and roles for composing complex systems. Also leads to a focus on structure-preserving maps.
+:::
+
+## Functorial Semantics
 - The notion of a model needs a language to construct that model and semantics to assign meaning to the construction. In language we consider this divide between structure and meaning in terms of syntax and semantics. 
-- A functor is a structure preserving map between two categories. For a functor $F: C\to D$ we can view this as in intepretation of category $C$ within category $D$. 
+- A functor is a structure-preserving map between two categories. For a functor $F: C\to D$ we can view this as an interpretation of category $C$ within category $D$.
 - A model can be considered a functor from a syntax category to a semantics category. 
 - The concept of functorial semantics was first described by William Lawvere in his PhD thesis
 
 
 # Applied Category Theory as an Information Paradigm
-Category theory shifts our perspective to describing and prescribing information objects to definings things by their structures and networks of relationships. 
+Category theory shifts our perspective to describing and prescribing information objects to defining things by their structures and networks of relationships. 
 Compositionality as assembling of local knowledges: Complex systems are assembled of smaller local subsystems and knowledge can be composed and translated across contexts. 
 
-# Categorical Information Science (CIS) as a computational modeling tool for critical social inquiry
+
 
 ## Knowledge Representation using Ologs {.section-cover}
 
@@ -523,82 +684,181 @@ Ologs consist of objects, drawn as boxes, and aspects, morphisms drawn as arrows
 ## Components of an olog
 
 - **Objects** Represented as boxes, these denote the entities or concepts within the domain.
-- **Aspects** Represented as arrows, these denote the relationships or functions between objects.
+- **Aspects** Represented as arrows, these are functional relationships: each instance of the source type is assigned exactly one instance of the target type.
 - **Facts** Statements about the commutativity of diagrams, ensuring consistency and coherence within the knowledge representation.
 
 Ologs define a conceptual schema for a domain
 
-## Example Olog
-![](images/example-olog.svg)
+## An Example Olog from Spivak and Kent
 
-## What can you do with Ologs
+![[@spivakOlogsCategoricalFramework2012]](images/spivak-kent-olog.png){fig-align="center"}
+
+The schema states the types of things and functional aspects between them
+
+::: {.notes}
+This is a deliberately small illustrative schema. The arrows are treated as functions: in this example, each participation is assigned one participant and one social practice. That assumption is part of the modeling choice, not a universal claim about social relations.
+:::
+
+## Commutative Diagram Example {.smaller}
+Under the framework of ologs a fact is a statement about the commutativity of a diagram, asserting that different paths between objects yield the same result.
+![](images/spivak-kent-commutative.png){width="80%" fig-align="center"}
+
+## Instances of Facts
+An instance of a fact gives concrete examples of entities that fit those types and aspects.
 
 
-# From Ologs to Attributed C-Sets
+![[@spivakOlogsCategoricalFramework2012]](images/spivak-kent-instances.png){fig-align="center"}
 
 
-## Formalizing Huey P Newton's Theory of Intercommunalism {.section-cover}
+## Beyond Ologs: Additional Categorical Structures {.smaller}
+
+Ologs offer one way to make a conceptual schema explicit. Other categorical structures have been proposed/explored that may be useful:
+
+::: {style="font-size: 0.72em;"}
+
+| Structure | Brief definition | Question it answers |
+|-----------|------------------|---------------------|
+| **Attributed C-sets** | C-sets extended with attributes on entities | How do I attach data and properties to a schema's entities? |
+| **Structured cospans** | Systems with interfaces that compose by gluing along shared boundaries | How do open systems combine? |
+| **Double categories** | Two kinds of morphisms: composing systems and mapping between them | How do I compare or refine whole models? |
+| **Sheaves** | Local data with conditions for gluing into a global whole | When do local perspectives cohere, and what impacts commensurability/incommensurability? |
+| **Markov categories** | Categorical statistics and probability | How do I represent uncertainty and conditional independence? |
+| **Toposes** | Model set-like structures with an internal logic | What logic governs a given modeled world? |
+
+:::
+
+
+
+
+## The Applied Category Theory Ecosystem {.section-cover}
+
+
+
+## Two Current Ways to Work with Formal Models {.smaller}
+
+::: {.columns}
+
+::: {.column}
+### CatColab
+
+A browser-based environment for collaboratively building formal conceptual models.
+
+- Work specific formal models, such as Ologs, causal loop diagrams, or stock-and-flow models
+- Useful for making a schema visible for discussion or collaboration
+
+[CatColab](https://catcolab.org/) · [Guides and example models](https://catcolab.org/help/guides/)
+:::
+
+::: {.column}
+### AlgebraicJulia
+
+An open-source software ecosystem for computational work with applied category theory.
+
+- Consists of Julia packages for working with specific categorical structures and concepts
+- Useful when the research question calls for computationally tractable representations and data manipulation
+
+[AlgebraicJulia](https://www.algebraicjulia.org/) · [Catlab.jl documentation](https://algebraicjulia.github.io/Catlab.jl/stable/)
+:::
+
+:::
+
+::: {.notes}
+These tools serve different purposes. CatColab offers a collaborative visual modeling environment. AlgebraicJulia is a software ecosystem, and Catlab.jl is a programming library within it. I am interested in how these tools might support different stages of formal modeling, not claiming they provide an automatic pipeline between one another. Both tools are fairly early stages but stable.
+:::
+
+## CatColab: Collaborative Conceptual Modeling
+
+- Choose a **logic**: the modeling language or theory
+- Specify a **model**: the formal schema or structure
+- Add a **diagram or instance**: things that populate the model
+- Use available **analysis**: options depend on the chosen logic
+
+CatColab’s examples include Ologs and Olog instances, as well as causal-loop, stock-and-flow, and Petri-net models.
+
+[Explore CatColab’s example models](https://catcolab.org/help/guides/example-models)
+
+::: {.notes}
+For my project, I could use CatColab to prototype an Olog based on a a specific conceptual schema, then discuss its choices with collaborators. The exercise should make visible how I define the boxes and arrows, what sources support them, and what the schema leaves out. The example models show what the platform currently offers; they are not evidence that my own social-ontology model has already been implemented.
+:::
+
+## 
+![An ontology of CatColab](images/catcolab-ontology.png){fig-align="center"}
+
+## AlgebraicJulia: Scientific Computing Based on Applied Category Theory
+
+**AlgebraicJulia** is the ecosystem. **Catlab.jl** is its Julia library.
+
+- Specify and work computationally with categorical structures
+- Explore diagrammatic and compositional representations
+- Connect formal structures to code when the research question calls for computation
+
+
+[AlgebraicJulia packages](https://www.algebraicjulia.org/) · [Catlab.jl documentation and limitations](https://algebraicjulia.github.io/Catlab.jl/stable/)
+
+::: {.notes}
+Catlab is a programming library, not a graphical editor, theorem prover, or proof assistant. I should present computational modeling as a possible research direction, not imply that Catlab automatically turns CatColab models into code or that it validates a model’s social or empirical claims.
+:::
+
+## Potential Role in my Project
+I plan to leverage both tools to explore whether a social-ontology model can be represented computationally, and what that makes possible to inspect or compare.
+
+## Exploratory Case: Intercommunalism {.section-cover}
 
 ## Introducing Intercommunalism
 
-Intercommunalism is a political and social theory developed by Newton in the later period of the Black Panther Party. Contemporary scholars such as Vasquez, Gipson, and Townes have argued that this theory constituted a prefiguring of modern critiques of racial capitalism, global communication, and data colonialism. 
+Huey P. Newton develops intercommunalism as a political theory in his later work. Intercommunalism emphasizes that under capitalism and monopoly capital's control of technology has led to the need for a new theory of society and political organization emphasizing globally interconnected groups over the nation-state. [@newtonNewHueyNewton2019]
+
+Newton makes a distinction between **Reactionary Intercommunalism** and **Revolutionary Intercommunalism**
+
+For contemporary perspectives on Intercommunalism see Gipson [-@gipsonDigitalEmpiresHuey2026], Towns [-@townsBlackMediaPhilosophy2022a], Vasquez [-@vasquezHueyNewtonAm2026]
 
 ## The Social Ontology of Intercommunalism
-Viewed from the perspective of social ontology, intercommunalism constitutes a nonideal, dialectical framework for rethinking the fundamental structures and relationships that underpin social life amidst technological and global transformations.
 
+As a test case, I am approaching intercommunalism as an account of social relations shaped by history, power, and political struggle. The concepts and relations to model still need to be grounded in a specific passage from Newton's writing.
 
+## Working Question: What Can Be Modeled?
 
+- **Question:** Which social entities and relations are central to Newton's account of intercommunalism, and what can a categorical representation make explicit?
+- **Process** Read through primary and secondary discussions of the theory; identify its concepts and relations; prototype a small schema; record interpretive choices and provenance.
+- **Open Questions:** How should the model represent historical change, conflict, and relations that are not function-like? What does it leave out?
 
-## Tool Ecosystem {.section-cover}
+::: {.notes}
+This is an exploratory case, not a completed model. My immediate next step is to choose a specific passage and page range from Newton's text. The model should make its source and interpretive choices visible, and the limitations are part of what I want to investigate.
+:::
 
-## Future Directions and Open Questions {.section-cover}
+## Future Directions and Open Questions {.section-cover} 
+
+## Future Directions {.smaller}
 - Search as Learning and Information Seeking as Socio-Cognitive Process: extend Brookes Fundamental equation of information science and models of search as learning using tools from applied category theory. 
 - From ologs and Attributed C sets to social logics via Topos Theory: Explore the potential of using toposes as a unifying framework for representing and reasoning about social structures, relationships, and logics in a categorical context.
-- 
+- Integrating Computational and Visual Approaches: Investigate how CatColab and Catlab.jl can complement each other in the modeling workflow, combining visual prototyping with computational analysis.
+
+
+## Extending beyond Ologs 
+Category theory, as a model of models, can be useful beyond ologs for representing and reasoning about complex social structures, systems and relationships.
+
+There is a need to represent dynamics within social systems and model complex entities as dynamic adaptive systems that evolve over time. 
+
+Causal loop diagrams can be employed to represent feedback mechanisms and interdependencies within social systems, capturing the dynamic interactions and potential emergent behaviors over time. and these models leveraged alongside ologs and more complex models 
+
+## A Draft Olog for an Algebra of Social Ontology
+
+![](images/algebra-olog.png){fig-align="center"}
+
+::: {.notes}
+A draft schema connecting ontology as a field of inquiry, a conceptual scheme, a formal ontology, and a specific social ontology. The aspects are working proposals: each arrow is a functional assignment I am still testing.
+
+Reading the arrows: every specific social ontology is a formal ontology; every formal ontology makes explicit one conceptual scheme and describes one domain; every conceptual scheme organizes a domain; a field of ontological inquiry investigates a domain. The asserted fact is that describing a domain factors through the conceptual scheme: describes = organizes composed with makes explicit. Open questions I want feedback on: whether "makes explicit" should be one-to-one, whether a formal ontology can express multiple schemes, and whether ontology-as-field should relate to conceptual schemes directly.
+:::
+
 
 ## References
 ::: {#refs} 
 :::
 
+## Slide Archive {.section-cover}
+for old slides
 
-## Appendix {.section-cover}
+## Models of Social Ontology as boundary objects
 
-## Diagram Examples {background-color="#03057C"}
-
-# Commutative Diagrams 
-![](images/commutative-square.svg)
-
-## Composition of Morphisms
-
-```{mermaid}
-flowchart LR
-  X((X)) -->|f| Y((Y))
-  Y -->|g| Z((Z))
-  X -->|g ∘ f| Z
-```
-
-The composite $g \circ f$ follows the same path from $X$ to $Z$ as $f$ followed by $g$.
-
-## An Olog-Style Diagram
-
-```{mermaid}
-flowchart LR
-  Participation["a participation"] -->|"has participant"| Person["a person"]
-  Participation -->|"is in"| Practice["a social practice"]
-```
-
-An illustrative schema: each participation has one participant and occurs in one social practice.
-
-## A Commutative Square
-
-$$
-\begin{array}{ccc}
-X & \xrightarrow{f} & Y \\
-\downarrow{h} & & \downarrow{k} \\
-Z & \xrightarrow{g} & W
-\end{array}
-\qquad k \circ f = g \circ h
-$$
-
-Both paths from $X$ to $W$ have the same composite.
-
+# Categorical Information Science (CIS) as a computational modeling tool for critical social inquiry

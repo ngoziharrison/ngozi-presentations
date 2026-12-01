@@ -1,0 +1,26 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+
+\begin{document}
+
+\begin{tikzpicture}[
+  stage/.style={draw, rounded corners=2pt, fill=blue!6, align=center,
+    text width=2.3cm, minimum height=1.45cm, inner sep=4pt},
+  flow/.style={-{Stealth[length=2.4mm]}, thick},
+  feedback/.style={-{Stealth[length=2.4mm]}, thick, dashed},
+  label/.style={font=\small, align=center}
+]
+  \node[stage] (sources) at (0, 0) {\textbf{Sources}\\Primary texts, archives,\\and situated knowledge};
+  \node[stage] (choices) at (3.15, 0) {\textbf{Interpretive choices}\\Concepts, relations,\\and provenance};
+  \node[stage] (model) at (6.3, 0) {\textbf{Formal model}\\Schema, instances,\\and stated assumptions};
+  \node[stage] (critique) at (9.45, 0) {\textbf{Critical review}\\Omissions, disagreement,\\and consequences};
+
+  \draw[flow] (sources) -- (choices);
+  \draw[flow] (choices) -- (model);
+  \draw[flow] (model) -- (critique);
+  \draw[feedback] (critique.south) -- ++(0, -1.3)
+    -| node[pos=0.55, below=5pt, label] {revise questions and choices} (choices.south);
+\end{tikzpicture}
+
+\end{document}
