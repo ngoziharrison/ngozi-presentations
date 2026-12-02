@@ -1,0 +1,37 @@
+% Draft olog relating ontology (field), a domain, a conceptual scheme,
+% a formal ontology, and a specific social ontology.
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+
+\begin{document}
+
+\begin{tikzpicture}[
+  typebox/.style={draw, rounded corners=2pt, fill=blue!7, align=center,
+    text width=3.4cm, minimum height=1.0cm, inner sep=6pt},
+  aspect/.style={-{Stealth[length=2.2mm]}, thick},
+  lbl/.style={font=\small, fill=white, inner sep=1.5pt}
+]
+  \node[typebox] (social) at (0, 0)
+    {a social ontology\\ \footnotesize (a specific olog of social entities)};
+  \node[typebox] (formal) at (5.2, 0)
+    {a formal ontology\\ \footnotesize (an explicit specification)};
+  \node[typebox] (scheme) at (10.4, 0)
+    {a conceptual scheme};
+  \node[typebox] (domain) at (10.4, 3.4)
+    {a domain of entities\\ \footnotesize (e.g.\ the social world)};
+  \node[typebox] (field) at (5.2, 3.4)
+    {a field of ontological inquiry\\ \footnotesize (e.g.\ ontology, social ontology)};
+
+  \draw[aspect] (social) -- node[lbl, above] {is} (formal);
+  \draw[aspect] (formal) -- node[lbl, above] {makes explicit} (scheme);
+  \draw[aspect] (scheme) -- node[lbl, right] {organizes} (domain);
+  \draw[aspect] (formal) -- node[lbl, sloped, above] {describes} (domain);
+  \draw[aspect] (field) -- node[lbl, above] {investigates} (domain);
+
+  \node[font=\small, align=center, text width=12.6cm] at (5.2, -1.7)
+    {Asserted fact: \emph{describes} $=$ \emph{organizes} $\circ$ \emph{makes explicit}.
+     Each aspect records a modeling choice, not a settled philosophical claim.};
+\end{tikzpicture}
+
+\end{document}

@@ -1,0 +1,21 @@
+% diagram of a product of two objects in a category
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz-cd}
+
+\begin{document}
+
+
+\begin{tikzcd}
+    & Q
+        \arrow[dl, "f"']
+        \arrow[dr, "g"']
+        \arrow[d, dashed, "\exists! u"] & \\
+    X & X \times Y 
+        \arrow[l, "\pi_1"'] 
+        \arrow[r, "\pi_2"] 
+    & Y
+\end{tikzcd}
+
+
+\end{document}

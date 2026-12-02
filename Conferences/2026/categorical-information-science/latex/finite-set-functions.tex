@@ -1,0 +1,15 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz-cd}
+
+\begin{document}
+
+\begin{tikzcd}[column sep=huge]
+  A = \{a,b,c\}
+    \arrow[r, "f"]
+    \arrow[rr, bend right=35, "g \circ f"']
+  & B = \{1,2\}
+    \arrow[r, "g"]
+  & C = \{\mathrm{red},\mathrm{blue}\}
+\end{tikzcd}
+
+\end{document}

@@ -1,0 +1,38 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+
+\begin{document}
+
+\begin{tikzpicture}[
+  typebox/.style={draw, rounded corners=2pt, fill=blue!7, align=center,
+    text width=3.1cm, minimum height=0.85cm, inner sep=5pt},
+  aspect/.style={-{Stealth[length=2.2mm]}, thick},
+  heading/.style={font=\bfseries\large},
+  tablebox/.style={draw, rounded corners=2pt, inner sep=8pt}
+]
+  \node[heading] at (2.25, 4.65) {SCHEMA};
+  \node[heading] at (2.25, 1.15) {INSTANCE};
+
+  \node[typebox] (participation) at (0, 3.1) {a participation};
+  \node[typebox] (person) at (4.5, 3.8) {a person};
+  \node[typebox] (practice) at (4.5, 2.4) {a social practice};
+
+  \draw[aspect] (participation.east) -- node[above, fill=white, inner sep=1pt, font=\small]
+    {has participant} (person.west);
+  \draw[aspect] (participation.east) -- node[below, fill=white, inner sep=1pt, font=\small]
+    {is in} (practice.west);
+
+  \node[tablebox] at (2.25, 0) {%
+    \begin{tabular}{ccc}
+      \textbf{Participation} & \textbf{Person} & \textbf{Practice} \\
+      $p_1$ & Ada & reading group \\
+      $p_2$ & Bo & tenant union
+    \end{tabular}%
+  };
+
+  \node[align=center, text width=9.0cm, font=\small] at (2.25, -1.45)
+    {Each aspect assigns one value to each participation in this example. Rows give example entities that fit the schema.};
+\end{tikzpicture}
+
+\end{document}
