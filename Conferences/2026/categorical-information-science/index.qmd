@@ -128,7 +128,7 @@ Tools
 - Social ontology and the structure of social reality
 - Concepts and their role in structuring knowledge and social reality
 
-## Motivating Question for Todays Presentation
+## Motivating Question for Todays Presentation {.smaller}
 - What is the role of concepts in structuring social reality?
 - What are the benefits and limits of formally modelling social concepts and ontologies?
 - How can we leverage category theory and critical theories of concepts to better understand and model social ontologies?
@@ -422,7 +422,7 @@ In category theory, we often need to reason about collections of objects and mor
 - **Russell's Paradox** A paradox that arises from considering the set of all sets that do not contain themselves. Sets are philosophically rich and complex and have been the subject of extensive study in the foundations of mathematics by Frege, Russell, Gödel, Cantor, and others.
 
 
-## Basic Concepts of Category Theory
+## Basic Concepts of Category Theory {.smaller}
 
 ::: {.callout-note title="Definition" icon="false"}
 
@@ -436,7 +436,9 @@ In category theory, we often need to reason about collections of objects and mor
 
 - For any two morphisms $f: X \to Y$ and $g: Y \to Z$ in a category $C$, there exists a composition morphism $g \circ f: X \to Z$ satisfying associativity and identity properties.
 
-The identity is a do-nothing arrow: composing with it leaves a morphism unchanged. Associativity means that for three composable arrows, grouping the compositions differently gives the same result:
+The **identity** sends an object to itself, composing with it leaves a morphism unchanged. 
+
+**Associativity** means that for three composable arrows, grouping the compositions differently gives the same result:
 
 $$
 \mathrm{id}_Y \circ f = f = f \circ \mathrm{id}_X, \qquad
